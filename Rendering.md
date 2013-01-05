@@ -164,6 +164,7 @@ DisplayTitle()
 
 > Note: This needs updating...
 
+```c
 MainGame()
 {
 	MainRoutines()
