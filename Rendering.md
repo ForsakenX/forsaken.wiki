@@ -132,6 +132,30 @@ MENU name = {  // a new menu
 } // end of menu
 ```
 
+## Some UI Processing Functions:
+
+## Some interesting functions in title.c
+
+```c
+      ProcessText()
+      ProcessSelect()
+      CheckKeysForChanges()
+      ProcessSlider()
+      ProcessSlider2()
+      ProcessList()
+      ProcessKeys()
+      ProcessBikerList()
+      ProcessSavedGameList()
+      ProcessPlayerList()
+      ProcessWeaponOrder()
+      ProcessPlaceTeamMember()
+      ProcessLevelList()
+      ProcessDifficultySet()
+      MenuProcess()
+      ProcessDefKey()
+      KeyDefine()
+```
+
 ## Title Room Pipeline:
 
 ```c
@@ -160,7 +184,7 @@ DisplayTitle()
 ```
 
 
-## In Game Rendering Pipeline:
+## Main Game Pipeline:
 
 > Note: This needs updating...
 
@@ -203,4 +227,3 @@ MainGame()
 	SetFOV( chosen_fov + fov_inc ); // nitro effect
 }
 ```
-
