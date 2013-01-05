@@ -10,6 +10,10 @@ https://github.com/ForsakenX
 
 https://github.com/ForsakenX/forsaken
 
+http://www.moddb.com/mods/forsakenx
+
+https://twitter.com/ForsakenGame
+
 ## Getting Help
 
 Check out the [[FAQ]].
