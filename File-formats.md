@@ -53,7 +53,8 @@ OFF                    Texture Pages, Offsets and Sizes for 2d FACEME polygons
 
 [[file format: BSP]]
 
+[[file format: BPS]]
+
 [[file format: RTL]]
 
 [[file format: PIC]]
-
