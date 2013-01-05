@@ -17,3 +17,5 @@ Welcome to the forsaken wiki!
 [[File Formats]]
 
 [[Sound]]
+
+[[Inputs]]
