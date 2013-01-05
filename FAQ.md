@@ -1,4 +1,4 @@
-## Latest Version / Texutres ?
+## Latest Version / Textures ?
 
 Currently the most updated version + textures can be found here: http://fly.thruhere.net/~silence/latest.html
 
