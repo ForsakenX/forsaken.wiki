@@ -18,7 +18,7 @@ You can find more information at the following links:
 
 Check out the [[FAQ]].
 
-For real time chat join the chat described below.
+For real time help [join the chat](irc://irc.freenode.net/#forsaken) described below.
 
 If all else fails email fskn.methods@gmail.com.
 
