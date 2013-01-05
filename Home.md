@@ -42,5 +42,3 @@ Some of our friends can also be found in: [[Descent Chats]]
 ## Developer / Engine Info
 
 [[Development]]
-
-<iframe src="http://fly.thruhere.net/lobby/"></iframe>
