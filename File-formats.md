@@ -5,7 +5,7 @@ Generally binary encoded using native types and c strings.
 
 ## Documented Formats
 
-Look for "file format" labeled [[_pages]].
+Look for "File Format" labeled [[_pages]].
 
 
 ## Format / Extension Table
