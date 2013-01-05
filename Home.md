@@ -20,20 +20,4 @@ Or just use the web chat client: http://fly.thruhere.net/lobby
 
 ## Developer / Engine Info
 
-[[Debugging]]
-
-[[Rendering]]
-
-[[Networking]]
-
-[[Preprocessor]]
-
-[[File Formats]]
-
-[[Sound]]
-
-[[Inputs]]
-
-[[Pickups]]
-
-[[Physics]]
+[[Developer]]
