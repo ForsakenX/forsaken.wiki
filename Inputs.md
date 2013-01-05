@@ -20,6 +20,8 @@ At game startup we enumerate the list of keys from SDL to build up vkey_maps str
 
 Old directx supported a buffered keyboard handle which would buffer keystrokes so you wouldn't miss any while the player is typing a text message etc.. We simulate this in input_sdl*.
 
+Check out [[KeyBoard Shortcuts]] for list of shortcuts.
+
 ## Joysticks
 
 See input_sdl.* and input.h for more information.
