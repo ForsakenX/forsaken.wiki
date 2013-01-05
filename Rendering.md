@@ -50,8 +50,9 @@ Various functions exist such as CenterPrintText() see text.*
 
 Forsaken has it's own user interface mostly in title.*
 
-General layout of the screen:
+General layout of in game HUD:
 
+```text
 +-----------------------------------------------------------+
 | player list             fps                         mines |
 |                      messages                             |
@@ -65,8 +66,8 @@ General layout of the screen:
 | shield                                          primary   |
 | hull                power pod level             secondary |
 +-----------------------------------------------------------+
+```
 
 DrawSimplePanel() // prints the ui in the above layout
-    PrintScoreSort(); // top left names
 
-
+PrintScoreSort(); // top left names
