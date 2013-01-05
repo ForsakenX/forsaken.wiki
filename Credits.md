@@ -1,3 +1,12 @@
+## Completeness
+
+This list isn't fully complete.
+
+If you've worked on something then just add your self or let someone know who has rights to edit this page.
+
+
+## List
+
 ```
 For spear heading everything needed for the project:
 
