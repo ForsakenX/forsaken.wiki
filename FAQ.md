@@ -71,3 +71,7 @@ Set SDL_DISABLE_LOCK_KEYS=1 in your environment to make it act like a normal but
 ## Keyboard Shortcuts
 
 Check out [[Keyboard Shortcuts]] page for a list.
+
+## Command Line Switches
+
+Check out [[Command Line]] for more information.
