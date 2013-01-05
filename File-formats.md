@@ -1,9 +1,9 @@
-## Format
+## Encoding
 
 Generally binary encoded using native types and c strings.
 
 
-## Documented Formats
+## Documented File Types
 
 Look for "File format" labeled [[_pages]].
 
