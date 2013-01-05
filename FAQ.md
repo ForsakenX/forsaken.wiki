@@ -29,3 +29,29 @@ The built in game list only supports internet (external) ip's so if you try to u
 If you want to play with others on the internet as well then generally have your local players join first and it should just work fine.  Again you can try to have them join your private address if joining the external doesn't work.
 
 If you want players to join later then they need to have their ports forwarded properly to each pc.  Port mappings must use the same number externally/internally hence 2300 -> 2300 , 2301 -> 2301 etc...
+
+## Router / Port Forwarding
+
+You must have your UDP port 2300 (by default) forwarded and that's it...
+
+You can change which port is used but the external to internal mapping must be 1 to 1 meaning 2300 -> 2300 or 2301 -> 2301 etc...
+
+## Hosting Games
+
+See above...
+
+## Joining Games
+
+See above...
+
+There is an exception when joining as the first player in which case you'll get in even without your port forwarded.
+
+This is a great feature for those who are behind firewalls they don't control like at a campus or hotel.
+
+This works because of the same reason your allowed to visit any web page (the host has their port open and you connected to them)...
+
+## My game doesn't show up in the list
+
+Is your port 2300 open ?  You can find out by joining the chat (for chat info see main wiki page) and typing !test at which point FsknBot will let test to see if it can join your game (this means you must be hosting a game obviously)...
+
+In network settings do you have "send tracker updates" enabled ?
