@@ -37,3 +37,11 @@ Color keying was a common technique in older rendering pipelines to reduce need 
 ## Fonts
 
 Fonts are loaded from textures and mapped to an ascii table.  They are rendered on quads (2 triangles that form a rectangle) orthogonally as a final rendering step.
+
+Files: text.*
+
+RGB Color Table:  Colourtrans[ MAXFONTCOLORS ]
+
+Color Names:   enum colors_t
+
+Various functions exist such as CenterPrintText() see text.*
