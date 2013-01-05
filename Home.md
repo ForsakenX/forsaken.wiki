@@ -18,6 +18,8 @@ You can find more information at the following links:
 
 Check out the [[FAQ]].
 
+Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues].
+
 For real time help [join the chat](http://fly.thruhere.net/lobby) described below.
 
 If all else fails email fskn.methods@gmail.com.
