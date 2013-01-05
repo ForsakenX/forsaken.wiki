@@ -248,3 +248,17 @@ ProcessShips()
 }
 
 ```
+
+## Lighting
+
+Forsaken lighting is all done on the cpu.
+
+Each frame most verts are crawled and distance to lights is calculated to blend the light color into the vert color.
+
+In NEW_LIGHTING verts are modified as they are passed through the pipeline.
+
+In classic lighting mode each render object has original vertices backed up and restored after modification.
+
+Forsaken currently only supports basic lights (go out in all directions) and spot lights (have a given direction and arc defining their cone).
+
+See render_* lights* and other files for more information.
