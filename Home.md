@@ -4,15 +4,15 @@ Welcome to the forsaken wiki!
 
 You can find more information at the following links:
 
-http://fly.thruhere.net
+[Forsaken Web Site](http://fly.thruhere.net)
 
-https://github.com/ForsakenX
+[ForsakenX Group](https://github.com/ForsakenX)
 
-https://github.com/ForsakenX/forsaken
+[Forsaken @ GitHub](https://github.com/ForsakenX/forsaken)
 
-http://www.moddb.com/mods/forsakenx
+[Forsaken @ ModDB](http://www.moddb.com/mods/forsakenx)
 
-https://twitter.com/ForsakenGame
+[Forsaken @ Twitter](https://twitter.com/ForsakenGame)
 
 ## Getting Help
 
