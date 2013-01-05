@@ -45,3 +45,28 @@ RGB Color Table:  Colourtrans[ MAXFONTCOLORS ]
 Color Names:   enum colors_t
 
 Various functions exist such as CenterPrintText() see text.*
+
+## User Interface
+
+Forsaken has it's own user interface mostly in title.*
+
+General layout of the screen:
+
++-----------------------------------------------------------+
+| player list             fps                         mines |
+|                      messages                             |
+|   MISSILE VIEW                               REAR VIEW    |
+|                                                           |
+|                                                           |
+|                      cross hair                           |
+| invul time                                                |
+| nitro time                                                |
+| choas time                                                |
+| shield                                          primary   |
+| hull                power pod level             secondary |
++-----------------------------------------------------------+
+
+DrawSimplePanel() // prints the ui in the above layout
+    PrintScoreSort(); // top left names
+
+
