@@ -1,3 +1,13 @@
+## Data
+
+Generally binary encoded using native types and c strings.
+
+
+## Documented Formats
+
+Look for "file format" labeled [[_pages]].
+
+
 ## Format / Extension Table
 
 ```
@@ -45,8 +55,3 @@ CAM                    camera File - Holding a camera Network
 
 OFF                    Texture Pages, Offsets and Sizes for 2d FACEME polygons
 ```
-
-
-## Documented Formats
-
-Look for "file format" labeled [[_pages]].
