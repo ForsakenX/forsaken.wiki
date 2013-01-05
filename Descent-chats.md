@@ -12,7 +12,7 @@ http://descentbb.net
 
 [#kahn @ irc.blitzed.org](irc://irc.blitzed.org/#kahn)
 
-## Descent Forum
+## DescentForum.net
 
 http://descentforum.net
 
@@ -24,6 +24,6 @@ http://descentforum.net
 
 http://kali.net
 
-## DXX Rebirth
+## DXX-Rebirth.com
 
 http://dxx-rebirth.com
