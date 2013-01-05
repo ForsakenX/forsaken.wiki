@@ -4,6 +4,18 @@
 2. Transparent objects are drawn with zbuffer writes disabled
 3. Orthogonal rendering last basically just text and 2d effects like lens flair
 
+## Visibility Lists / Level Groups
+
+Pre generated visibility lists are used to selectively render different areas of the level.  Each level is broken up into named level groups.  The engine tracks which group the player is currently in and based on the visibility list it knows which groups to render.  Unless the player is outside the level in which case all groups are rendered (generally this is only possible in debug mode).
+
+## Portals / Level Groups
+
+Where level groups touch they form a planar polygon surface called a portal.  These regions are defines inside the mx level format.  The engine clips other level groups to this portal to reduce rendering.
+
+## BSP Trees
+
+> Note that Forsaken only uses BSP trees for determining if something is inside/outside of a level group.  BSP Trees used in this fashion as called bounding bsp volumes and are not used for any type of render sorting, culling, of polys etc.. 
+
 ## Particles - 2d Face Me Polys
 
 Various particle affects such as fire (explosions, pyro), smoke (ships, missiles), engine lights, trojax, pulsars, orbitals, and others are generally a texture with transparent/color-keyed pixels rendered to flat quads (two triangles) which can give the appearance of 3d object.  Things like smoke and pyro rotate and switch between different images (like a gif) to make it look random and more realistic.
