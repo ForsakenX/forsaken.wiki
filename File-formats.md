@@ -1,4 +1,4 @@
-## Data
+## Format
 
 Generally binary encoded using native types and c strings.
 
