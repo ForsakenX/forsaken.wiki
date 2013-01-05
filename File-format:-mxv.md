@@ -44,7 +44,7 @@ num_animations : uint16
 }[ num_animations ]
 mxvflag : uint16 // always 1 for mxv format
 {
-	group_name : '\0' separated string
+	group_name : '\\0' separated string
 	group_center(x, y, z) : all float
 	group_half_size(x, y, z) : all float
 	num_portals_in_group : uint16
