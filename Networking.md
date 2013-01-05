@@ -28,3 +28,18 @@ The in game list pulls from these xml/json files.
 
 See [[Network Packets]] for more information packets.
 
+## Hit Perspective
+
+All physics and collisions are done locally for the most part thus there is no central authority on who hits/kills who.
+
+As far as points/kills there is two modes a game can be set to in regards to determining when a player is hit.
+
+* shooter perspective - The shooter's system determines when hits register sending a i-hit-you message to the other player.
+* target perspective - The target's system determines when hits register.
+
+Since most physics is done locally there can very well be mines that blow up on one screen that don't blow up on someone else's..  There is many reasons for this such as:
+
+* the interval of the mines bobbing has drifted between the systems
+* dropped bullet packets are not received
+* all players may not be fully meshed to one another
+
