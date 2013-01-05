@@ -18,7 +18,7 @@ Previously this was done by DirectX but was later ported to a custom layer.
 
 See net.h and net_enet* for detailed information on the protocol.
 
-High Level Protocol Steps:
+### Protocol
 
 ```c
 	(negotiate) when a new connection is made 
@@ -88,6 +88,58 @@ High Level Protocol Steps:
 		there is no messages about it
 ```
 
+### Hand Shaking
+
+```
+
+== Connecting ==
+
+1. new player connects to the host
+
+2. host tells existing players to connect to new player
+
+3. existing players tell the host when they succeed/fail to connect
+
+if a player fails to connect
+
+	4. host tells everyone to drop the player
+
+	5. host drops the player
+
+	6. failed to synch
+
+if all players connected fine
+
+	4. host sends out a new player event
+
+	5. players receive the event
+
+	6. new player is in the game
+
+== In game ==
+
+A) if a player loses connection to another player
+
+	1. the player tells the host they lost connection to them
+
+	2. the host checks if he's still connected
+
+		3.1. if the host is still connected
+
+			he tells the players to reconnect
+
+		3.2. if the host is not connected
+
+			he tells everyone to drop the connection
+
+B) if the host loses connection to a player
+
+	1. he tells everyone to drop the player
+	
+	2. everyone drops the player
+
+```
+
 ## Game List
 
 Hosts publish them selves by sending a beacon to a service running on fly.thruhere.net which will publish the game to xml/json files and announce it in the #forsaken irc chat on freenode.
@@ -113,7 +165,7 @@ Since most physics is done locally there can very well be mines that blow up on 
 * dropped bullet packets are not received
 * all players may not be fully meshed to one another
 
-## Protocol
+## Forsaken Protocol
 
 ```c
 JOINING:
