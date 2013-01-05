@@ -1,0 +1,1 @@
+To generate profiling output run, "gprof ./projectx-binary ./gmon.out > gmon.txt"
