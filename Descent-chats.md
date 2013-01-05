@@ -1,8 +1,12 @@
-## Descent BB & Chat
+## Descent BB . com & Chat
 
 http://descentbb.com
 
 [#descent3 @ irc.gamesurge.net](irc://irc.gamesurge.net/#descent3)
+
+## Descent BB . net
+
+http://descentbb.net
 
 ## Kahn Chat
 
@@ -23,7 +27,3 @@ http://kali.net
 ## DXX Rebirth
 
 http://dxx-rebirth.com
-
-## Descent BB
-
-http://descentbb.net
