@@ -41,8 +41,8 @@ Some of our friends can also be found in: [[Descent Chats]]
 
 ## Developer / Engine Info
 
-[[Development]]
+Forsaken [[Development]] information.
 
 ## Credits
 
-[[Credits]]
+List of contributors to ForsakenX: [[Credits]]
