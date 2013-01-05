@@ -34,7 +34,7 @@ How to use issues properly (at least how github wants you to use it).
 
 https://github.com/blog/831-issues-2-0-the-next-generation
 
-## Branching
+### Branching
 
 Seems like a rather straight forward and common sense approach to branching ?
 
