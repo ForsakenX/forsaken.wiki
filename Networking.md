@@ -69,3 +69,64 @@ NAMES:
 	ShipNum and network_player pointer are used to fill in Names[]	
 			
 ```
+
+## Process Packets Code Path
+
+```c
+ReceiveGameMessages()
+	EvaluateMessage()
+```
+
+## Incoming Bullet Code Path
+
+```c
+EvaluateMessage()
+	case MSG_VERYSHORTFUPDATE:
+		FirePrimaryWeapons()
+			InitOnePrimBull()
+
+				// no primaries get created
+				// NOTE: groups will be visible if a REMOTE CAM is VIEWING the OBJECT
+				//       (and attached light source etc..)
+
+				if ( !IsGroupVisible[ Group ] &&
+				     !VisibleOverlap( Ships[ Current_Camera_View ].Object.Group, Group, NULL )
+				     && !outside_map )
+
+					return false;
+
+		FireSecondaryWeapons()
+			InitOneSecBull()
+
+				// secondaries that do not get created
+				case MUGMISSILE:
+				case ENEMYSPIRALMISSILE:
+				case ENEMYHOMINGMISSILE:
+				case ENEMYBLUEHOMINGMISSILE:
+				case ENEMYFIREBALL:
+				case ENEMYDEPTHCHARGE:
+				case TITANSTARSHRAPNEL:
+				case THIEFMISSILE:
+				case MULTIPLEMISSILE:
+				case ENEMYTENTACLE:
+
+					// NOTE: groups will be visible if a REMOTE CAM is 
+					//       VIEWING the OBJECT (and attached light source etc..)
+
+				if ( !IsGroupVisible[ Group ] &&
+				     !VisibleOverlap( Ships[ Current_Camera_View ].Object.Group, Group, NULL )
+				     && !outside_map )
+
+					return false;
+
+				// secondaries that get created
+				case SOLARISMISSILE:
+				case SCATTERMISSILE:
+				case TITANSTARMISSILE:
+				case GRAVGONMISSILE:
+				case PURGEMINE:
+				case PINEMINE:
+				case QUANTUMMINE:
+				case SPIDERMINE:
+				case PINEMISSILE:
+```
