@@ -26,7 +26,8 @@ TITANBITS_SEND
 
 NO_ORBITAL_POLYS
 
-	DESC:	This flag turns on/off rendering of little circles around your cursor to signify that you have orbitals
+	DESC:	This flag turns on/off rendering of little circles around your cursor to signify that
+                you have orbitals
 
 	ON:	Turns off the rendering of the circles.
 
@@ -59,8 +60,10 @@ add _CRT_SECURE_NO_WARNINGS,_CRT_SECURE_NO_DEPRECATE to all to reduce warnings.
 Barebones:                    BSP
 Final Release:                BSP,PLAYER_SPEECH_TAUNTS
 Final Release Optimisations:  USEINLINE,FINAL_RELEASE,BSP,PLAYER_SPEECH_TAUNTS
-Debug:                        DEBUG_ON,DEBUG,Z_TRICK,DEBUG_COMP,DEBUG_ENUM_PLAYERS,DEBUG_SPOTFX_SOUND,DEBUG_VIEWPORT,DPTEST
-Debug Optimisations:          USEINLINE,FINAL_RELEASE,DEBUG_ON,DEBUG,Z_TRICK,DEBUG_COMP,DEBUG_ENUM_PLAYERS,DEBUG_SPOTFX_SOUND,DEBUG_VIEWPORT,DPTEST
+Debug:                        DEBUG_ON,DEBUG,Z_TRICK,DEBUG_COMP,DEBUG_ENUM_PLAYERS,DEBUG_SPOTFX_SOUND,
+                              DEBUG_VIEWPORT,DPTEST
+Debug Optimisations:          USEINLINE,FINAL_RELEASE,DEBUG_ON,DEBUG,Z_TRICK,DEBUG_COMP,DEBUG_ENUM_PLAYERS,
+                              DEBUG_SPOTFX_SOUND,DEBUG_VIEWPORT,DPTEST
 
 -------------------------------------
 
@@ -74,18 +77,22 @@ FINAL_RELEASE         // enables some extra inlining and hides weapon kills info
 
 // useable
 BSP                   // needed or else levels wont load
-PLAYER_SPEECH_TAUNTS  // enables you to press a key and send a biker voice taunt (sound doesn't play on other people's machines yet)
+PLAYER_SPEECH_TAUNTS  // enables you to press a key and send a biker voice taunt
+                         Note: sound doesn't play on other people's machines yet
 REMOTE_CAMERA_ENABLED // enables remote camera view in game (press 12 to turn on)
 REFLECTION            // enables extra camera which uses other bikes to show your reflection
 CLIP_LINES            // changes input in ClipGroup() from GroupImIn to group
-MULTIPLE_READINPUTS   // moves ReadInput() further down RenderScene() - no apparent controls difference in brief game
+MULTIPLE_READINPUTS   // moves ReadInput() further down RenderScene() - no apparent controls
+                         difference in brief game
 COOPERATIVE           // adjusts single player AI to attack nearest player in range
 USE_DINPUT_KEYNAMES   // - no apparent controls difference in brief game
 SINT_PEACEFROG_CHEAT  // titans and titan sharpnel home in on enemy targets
 OLD_JOYSTICK_FORMAT   // old joystick format for config (config.c)
 OLD_METHOD            // old method of trojax hitting a player (Primary.c)
-BUGGED_STATIC_POV_NAME    // instead of displaying joystick axis not connected, show the name of the axis that is not working correctly
-ENUM_PLAYERS_ON_TITLES    // gets number of players (and names) at join screen (DPlayEnumPlayers()) instead of calculating ??
+BUGGED_STATIC_POV_NAME    // instead of displaying joystick axis not connected, show the name of
+                             the axis that is not working correctly
+ENUM_PLAYERS_ON_TITLES    // gets number of players (and names) at join screen (DPlayEnumPlayers())
+                             instead of calculating ??
 
 // debugging options
 DEBUG_ON              // enables debug menu options from within the game
@@ -165,7 +172,8 @@ FIX_MXA_UV            //
 NOTYET                //
  
 UDP_PINGS             // compiles/runs ok
-DOES_NOT_WORK_FOR_BLASTER // adds alpha setting to between frames of MXA model animation colours (i see no visual difference of pickups or bikes)
+DOES_NOT_WORK_FOR_BLASTER // adds alpha setting to between frames of MXA model animation colours (i see
+                             no visual difference of pickups or bikes)
 
 // these two are linked in Node.c
 CHECK_NODE_DISTANCES                //
