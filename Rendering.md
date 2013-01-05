@@ -83,3 +83,51 @@ DisplayTitle() // top level routine
     DisplayTextItem() // print actual text strings
       DisplayTextCharacter() // print characters
 ```
+
+2d menus are defined in title.c
+
+Menu Entry Definitions are in the format:
+
+```c
+MENU name = {  // a new menu
+
+  text_name,
+  enter_menu_function,
+  exit_menu_function,
+  NULL,
+  NULL,
+  0,
+
+  { // entries
+
+    { // menu entry
+
+      // bounding box
+      x (int),
+      y (int),
+      xMax (int),
+      yMax (int),
+      ? (int),
+
+      text (char*),     // the text to display
+
+      font-size,      // font size of the text
+
+      TEXTFLAG [| TEXTFLAG ...],  // tell the text how to act
+
+      target_variable (void*),    // variable to manipulate
+
+      ?,
+      run_on_focus(),     // run this function on focus
+      ?,
+      ?,
+      ?
+
+    }, // end of entry
+
+    // required last menu entry
+    { -1, -1, 0, 0, 0, "", 0, 0,  NULL, NULL, NULL, NULL, NULL, 0 }
+
+  } // end of entries
+} // end of menu
+```
