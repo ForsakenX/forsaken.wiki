@@ -131,3 +131,75 @@ MENU name = {  // a new menu
   } // end of entries
 } // end of menu
 ```
+
+## Title Room Pipeline:
+
+```c
+DisplayTitle()
+	BeginScene()
+		SetMatrix()
+		SetViewport()
+		ClearBuffers()
+		InitPolySort()
+		Execute()
+		ModelDisp()
+		DisplaySolidGroupClippedPolys()
+		DisplaySolidGroupClippedFmPolys()
+		Execute()
+		Execute()
+		DisplayGroupClippedPolys()
+		DisplayGroupClippedFmPolys()
+		ExecuteTransExe()
+		ExecuteTransExeUnclipped()
+		DisplayGroupUnclippedFmPolys()
+		DisplayGroupUnclippedPolys()
+		DisplayNonSolidScrPolys()
+		Execute()
+		DisplaySolidScrPolys()
+	EndScene()
+```
+
+
+## In Game Rendering Pipeline:
+
+> Note: This needs updating...
+
+MainGame()
+{
+	MainRoutines()
+	{
+		ProcessShips();
+		FirePrimary();
+		FireSecondary();
+		ProcessEnemies();
+		ProcessSpotFX();
+		ProcessPrimaryBullets();
+		ProcessSecondaryBullets();
+		RegeneratePickups();
+		ProcessPickups();
+		ProcessBGObjects( TRUE );
+		ProcessRestartPoints();
+		ProcessModels();
+		ProcessPolys();
+		ProcessXLights( &Mloadheader );
+		DoAfterBurnerEffects();
+		FmPolyProcess();
+		ShowScreenMultiples();
+		ProcessActiveConditions();
+		ProcessTriggerAreas();
+		ProcessGoals();
+		WaterProcess();
+		ProcessRTLights();
+	}
+	TloadCheckForLostSurfaces()
+	{
+		TloadReloadTextureSurf()
+		TloadReloadPlaceHolder()
+	}
+	BeginScene()
+		RenderCurrentCamera()
+	EndScene()
+	SetFOV( chosen_fov + fov_inc ); // nitro effect
+}
+```
+
