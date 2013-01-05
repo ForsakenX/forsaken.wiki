@@ -99,12 +99,17 @@ DEBUG_ON              // enables debug menu options from within the game
 DEBUG                 // aids debugging for framelag out of range (Oct2.c) and collisions (Node.c)
 Z_TRICK               // adds Z Buffer clearing on/off to detail levels menu
 DEBUG_COMP            // writes componented object data info (CompObjects.c) to logs for debugging
-DEBUG_ENUM_PLAYERS    // displays the status of player's at the 'start game' screen (chat area) before launching game
-DEBUG_SPOTFX_SOUND    // displays informational messages about spot sound fx (.FX files) errors from spotfx.c
+DEBUG_ENUM_PLAYERS    // displays the status of player's at the 'start game' screen (chat area)
+                         before launching game
+DEBUG_SPOTFX_SOUND    // displays informational messages about spot sound fx (.FX files) errors
+                         from spotfx.c
 DPTEST                // displays networking informational messages in-game: Dpthread.c ListenThread()
-DEBUG_VIEWPORT        // displays detailed information (size, xpos, width etc.) about a viewport (camera window) if a function fails.
+DEBUG_VIEWPORT        // displays detailed information (size, xpos, width etc.) about a viewport
+                         (camera window) if a function fails.
 
-LOBBY_DEBUG           // compiles/runs ok (Oct2.c) only used in one place to include 2 things - not needed? delete?
+LOBBY_DEBUG           // compiles/runs ok (Oct2.c) only used in one place to include 2 things
+                         Note: not needed? delete?
+
 DEBUG_MULTI_RAYS      // compiles/runs ok (Collision.c)
 TESTING_SUBTRACTIVE   // compiles/runs ok
 DEBUG_PICKUPS         //
@@ -127,7 +132,8 @@ TRILINEAR_MENU_OPTION // causes game to crash
 SCROLLING_MESSAGES    // causes lots of errors in Text.c
 PHILHASTIME           // generates errors in Oct2.c - used in ScoreDisplayOrig() (end of level stats)
 POLYGONAL_COLLISIONS  // crashes on level load - generates MCload non zero failed
-UNSCRAMBLE            // crashes on level load - generates PreMload() Incomptible level( .MXV ) file data\<level>\level.mxv
+UNSCRAMBLE            // crashes on level load - generates PreMload() Incomptible level( .MXV )
+                         file data\<level>\level.mxv
 DEBUG_SFX             // generates errors in Oct2.c
 MENU_FORMAT_DEBUG     // generates errors in Title.c
 
@@ -172,8 +178,8 @@ FIX_MXA_UV            //
 NOTYET                //
  
 UDP_PINGS             // compiles/runs ok
-DOES_NOT_WORK_FOR_BLASTER // adds alpha setting to between frames of MXA model animation colours (i see
-                             no visual difference of pickups or bikes)
+DOES_NOT_WORK_FOR_BLASTER // adds alpha setting to between frames of MXA model animation colours
+                             (i see no visual difference of pickups or bikes)
 
 // these two are linked in Node.c
 CHECK_NODE_DISTANCES                //
