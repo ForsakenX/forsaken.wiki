@@ -1,3 +1,7 @@
+## Latest Version / Texutres ?
+
+Currently the most updated version + textures can be found here: http://fly.thruhere.net/~silence/latest.html
+
 ## Request a Feature or Submit a Bug ?
 
 Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
