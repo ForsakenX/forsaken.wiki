@@ -16,7 +16,77 @@ Forsaken is a peer-to-peer game meaning everyone connects to everyone else in th
 
 Previously this was done by DirectX but was later ported to a custom layer.
 
-See net.h and net_enet*
+See net.h and net_enet* for detailed information on the protocol.
+
+High Level Protocol Steps:
+
+```c
+	(negotiate) when a new connection is made 
+	
+	
+		send my id/name/port  > 
+		                      <  acknowledge receipt
+	
+		                      <  send my id/name/port
+		acknowledge receipt   >
+	
+		              negotiation complete
+	
+	
+	new player connects to host 
+	
+		1. host and newplayer negotiate 
+		     (except the newplayer doesn't have an id yet to send
+		       the host will generate one for him after this)
+		
+		2. host assigns and gives newplayer his id
+		3. newplayer acknowledges receiving his id
+		4. host tells existingplayers to connect to newplayer + hislocalport  
+		
+		note: 
+		  based on these steps if your the FIRST player in the game
+		  then the host will always tell you to connect to newplayers
+		  there will never be anyone that initiates a connection to you
+		  hence you do not need to have your port open
+		
+		(synching faze)
+		
+		5. existingplayers connect and negotiate with newplayer
+		
+		  a. if anyone fails
+		
+		       1. tell the host that I failed to connect
+		       2. host kicks newplayer
+		       3. host tells everyone to kick newplayer
+		
+		  b. if all succeed
+		
+		       1. host sends a newplayerevent to everyone
+		       2. existingplayers now see the newplayer join
+		
+		       3. host sends newplayerevent to the newplayer for all existingplayers
+		       4. the newplayer now sees everyone else join the game
+		
+	someone receives/loses a connection 
+	
+		1. tell the host
+	
+	  	a. if the host is connected to them
+	
+		     1. host tells him to reconnect
+	
+	  	b. if the host is not connected to them
+	
+	    	 2. host tells him to drop that connection
+	
+	host leaves the game 
+	
+		player with the lowest id becomes host
+	
+		this happens locally on everyone's computers
+	
+		there is no messages about it
+```
 
 ## Game List
 
