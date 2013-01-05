@@ -1,5 +1,9 @@
 Welcome to the forsaken wiki!
 
+## General Information
+
+[[FAQ]]
+
 ## Developer / Engine Info
 
 [[Debugging]]
