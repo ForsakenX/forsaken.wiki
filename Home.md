@@ -19,3 +19,5 @@ Welcome to the forsaken wiki!
 [[Sound]]
 
 [[Inputs]]
+
+[[Pickups]]
