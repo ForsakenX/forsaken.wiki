@@ -1,6 +1,12 @@
+## Request a Feature or Submit a Bug ?
+
+Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
+
+
 ## General list of Players ?
 
-[[Players]]
+A semi updated list is here: [[Players]]
+
 
 ## CD Audio / Music
 
