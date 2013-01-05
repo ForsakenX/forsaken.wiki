@@ -4,6 +4,13 @@
 2. Transparent objects are drawn with zbuffer writes disabled
 3. Orthogonal rendering last basically just text and 2d effects like lens flair
 
+## Level Groups
+
+Forsaken levels are broken up into various named groups that connect to one another.  Groups generally don't have many restrictions on their geometry.  They use a bsp tree to define outside/inside of the group.
+
+Forsaken also allows groups to overlap to create multi dimensional levels.  For instance the Pandora level has a small sphere in the middle of a room where you can enter it on one side that opens up to a whole new region of the level.
+
+
 ## Visibility Lists / Level Groups
 
 Pre generated visibility lists are used to selectively render different areas of the level.  Each level is broken up into named level groups.  The engine tracks which group the player is currently in and based on the visibility list it knows which groups to render.  Unless the player is outside the level in which case all groups are rendered (generally this is only possible in debug mode).
