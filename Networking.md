@@ -26,5 +26,5 @@ The in game list pulls from these xml/json files.
 
 ## Network Packets
 
-See [[Network Packets]] for a list.
+See [[Network Packets]] for more information packets.
 
