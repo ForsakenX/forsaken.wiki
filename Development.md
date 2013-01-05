@@ -4,8 +4,6 @@ Information on the Forsaken engine.
 
 [[Debugging]]
 
-[[Profiling]]
-
 [[Rendering]]
 
 [[Networking]]
