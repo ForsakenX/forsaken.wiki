@@ -19,3 +19,11 @@ In game you can switch to debug mode which will add a new debug menu that allows
 ## Profiling
 
 To generate profiling output run, "gprof ./projectx-binary ./gmon.out > gmon.txt"
+
+## Using a Debugger (gdb)
+
+Check out the [forsaken-libs](https://github.com/ForsakenX/forsaken-libs) run.sh which shows how you can call it.
+
+But generally:
+
+   gdb --args ./projectx -chdir $px_folder
