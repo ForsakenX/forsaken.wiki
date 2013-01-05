@@ -15,3 +15,7 @@ Use Msg( format, ... ) to create a pop up window for errors that the player shou
 ## Debug Mode
 
 In game you can switch to debug mode which will add a new debug menu that allows you to turn on various debug rendering features such as ability to see collision skins, unspawned enemies, etc..
+
+## Profiling
+
+To generate profiling output run, "gprof ./projectx-binary ./gmon.out > gmon.txt"
