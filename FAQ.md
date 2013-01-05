@@ -59,3 +59,11 @@ In network settings do you have "send tracker updates" enabled ?
 ## List of key names for using in the pilots file
 
 [[Pilot KeyMaps]]
+
+## Wide Screen
+
+You may need to pass -aspect:x:y on the command line to stop stretching.
+
+## Caps Lock Button
+
+Set SDL_DISABLE_LOCK_KEYS=1 in your environment to make it act like a normal button.
