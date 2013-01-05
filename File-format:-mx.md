@@ -2,7 +2,7 @@
 Execution list format  (*.mx):
 
 num_texture_files : uint16
-texture_file_name[num_texture_files] : '\0' separated strings
+texture_file_name[num_texture_files] : '\\0' separated strings
 num_groups : uint16
 {
 	num_exec_lists : uint16
