@@ -1,8 +1,10 @@
-This list is not complete nor updated constantly.
+This list is not complete nor is it likely to be updated but it gives you a general idea.
+
+There is constantly new players trying out the game , some stay , some don't , old players come back , they might stay for some time , active players may not always be around 24x7x365...
 
 ```
 NAME		Country		State		City		UTC		Email	
-======================================================================================================
+=====================================================================================
 
 badsector	USA
 bdb		USA		Texas		Dallas
