@@ -3,6 +3,7 @@ This list is not complete nor updated constantly.
 ```
 NAME		Country		State		City		UTC		Email	
 ======================================================================================================
+
 badsector	USA
 bdb		USA		Texas		Dallas
 bully		USA		Massachusets	
