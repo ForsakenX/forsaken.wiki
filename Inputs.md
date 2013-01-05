@@ -28,9 +28,12 @@ Most support that we had in DirectX exists.
 
 See [[FAQ]] for information on button name mappings.
 
-## Configs
+## Configs / Pilots
 
 See configs.* and pilots folder.
+
+Check out [[Pilot KeyMaps]] for list of names you can use in pilots file.
+
 
 ## General Input Handling
 
