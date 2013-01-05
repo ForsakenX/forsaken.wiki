@@ -1,4 +1,4 @@
-irc://irc.gamesurge.net/#descent3 Ran by descentbb.com
+irc://irc.gamesurge.net/#descent3 Ran by [descentbb.com]
 
 irc://irc.blitzed.org/#kahn
 
