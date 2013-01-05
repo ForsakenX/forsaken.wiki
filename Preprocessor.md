@@ -133,7 +133,7 @@ SCROLLING_MESSAGES    // causes lots of errors in Text.c
 PHILHASTIME           // generates errors in Oct2.c - used in ScoreDisplayOrig() (end of level stats)
 POLYGONAL_COLLISIONS  // crashes on level load - generates MCload non zero failed
 UNSCRAMBLE            // crashes on level load - generates PreMload() Incomptible level( .MXV )
-                         file data\<level>\level.mxv
+                         file data\\<level>\\level.mxv
 DEBUG_SFX             // generates errors in Oct2.c
 MENU_FORMAT_DEBUG     // generates errors in Title.c
 
