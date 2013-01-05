@@ -200,3 +200,42 @@ EvaluateMessage()
 				case SPIDERMINE:
 				case PINEMISSILE:
 ```
+
+## Bandwidth
+
+
+	The formula to calculate bandwidth for a single direction (downstream vs upstream) on a single player is:
+
+		Where N is number of players
+		Bytes is the size of the packet
+		Rate is the packets per second sent
+
+		bw = (N-1) * Bytes * Rate 
+
+	For the entire network is sending:
+
+		N * bw
+
+	And for a single client bidirectional bw is:
+
+		2 * bw
+
+	Position updates (VERYSHORTUPDATEMSG) are 40 bytes using short packets.
+
+	A game with 4 people at stand still would require (not including udp/enet overhead):
+
+		2 * (4-1) * 40B * 30pps = 7,200Bps
+		2 * (4-1) * 40B * 15pps = 3,600Bps
+
+	56k can handle 7000Bps
+
+		So if you want to figure out pps to set you would use:
+
+			pps = 7,000Bps / ( 2 * (N-1) * 40B )
+
+		If you had 4 people in the game the result would be:
+
+			29pps = 7,000Bps / ( 2 * (4-1) * 40B )
+
+	But don't forget that you need some breathing room on in there for other types of pkts.
+	Bullet, stats, pickups, bg objects everything has a pkt and they are much larger.
