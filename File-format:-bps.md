@@ -1,3 +1,5 @@
+Portals define the region connecting level groups together and allow you to move between them and to see into them.
+
 > Note: This needs to be fixed.  It appears to be currently a mix of BSP and PBS information.
 
 ```c
