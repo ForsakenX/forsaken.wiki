@@ -1,10 +1,10 @@
-## Descent BB . com & Chat
+## DescentBB.com
 
 http://descentbb.com
 
 [#descent3 @ irc.gamesurge.net](irc://irc.gamesurge.net/#descent3)
 
-## Descent BB . net
+## DescentBB.net
 
 http://descentbb.net
 
@@ -12,7 +12,7 @@ http://descentbb.net
 
 [#kahn @ irc.blitzed.org](irc://irc.blitzed.org/#kahn)
 
-## Descent Forum & Chat
+## Descent Forum
 
 http://descentforum.net
 
