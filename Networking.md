@@ -43,3 +43,29 @@ Since most physics is done locally there can very well be mines that blow up on 
 * dropped bullet packets are not received
 * all players may not be fully meshed to one another
 
+## Protocol
+
+```c
+JOINING:
+
+	HEREIAM -> host
+
+	host -> MSG_INIT {
+		if player id (aka MSG_INIT.YouAre) >= MAX_PLAYERS
+		then player not allowed in
+	}
+
+	MSG_STATUS -> everyone
+
+	send player information about the game such as active mines, pickups etc..
+
+NAMES:
+
+	On
+		status messages (mainly for title screen)
+		update messages (when joining late or in game)
+		on name change messages
+
+	ShipNum and network_player pointer are used to fill in Names[]	
+			
+```
