@@ -2,7 +2,6 @@ Welcome to the forsaken wiki!
 
 ## Developer / Engine Info
 
-[Debugging]
+[[Debugging]]
 
-[Rendering]
-
+[[Rendering]]
