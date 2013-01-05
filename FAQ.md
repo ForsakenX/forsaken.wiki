@@ -55,3 +55,7 @@ This works because of the same reason your allowed to visit any web page (the ho
 Is your port 2300 open ?  You can find out by joining the chat (for chat info see main wiki page) and typing !test at which point FsknBot will let test to see if it can join your game (this means you must be hosting a game obviously)...
 
 In network settings do you have "send tracker updates" enabled ?
+
+## List of key names for using in the pilots file
+
+[[Pilot KeyMaps]]
