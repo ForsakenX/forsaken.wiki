@@ -1,5 +1,3 @@
-# Debug Info
-
 Add -debug to the command line.
 
 Use DebugPrintf( format, ... ) to print to stderr
