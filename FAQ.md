@@ -75,3 +75,10 @@ Check out [[Keyboard Shortcuts]] page for a list.
 ## Command Line Switches
 
 Check out [[Command Line]] for more information.
+
+## Platforms
+
+Forsaken is currently used and tested by players on Linux, Mac, and Windows/Wine.
+
+* Linux - See the [[Linux FAQ]] for more information.
+* Mac OSX - READ the information on this page: http://fly.thruhere.net/download/versions/mac/
