@@ -49,14 +49,4 @@ OFF                    Texture Pages, Offsets and Sizes for 2d FACEME polygons
 
 ## Documented Formats
 
-[[file format: FX]]
-
-[[file format: BSP]]
-
-[[file format: BPS]]
-
-[[file format: RTL]]
-
-[[file format: PIC]]
-
-[[file format: ZON]]
+Look for "file format" labeled [[_pages]].
