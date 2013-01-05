@@ -76,8 +76,13 @@ uint32 BuildShipFlags( BYTE Player )
 
   Flags = Ships[Player].Object.Flags;    // Flags
 
-  Flags &= ~( SHIP_IsHost + SHIP_Enable + SHIP_Invul + SHIP_PowerLevelBit1+SHIP_PowerLevelBit2 + SHIP_ModeBit1 + SHIP_ModeBit2 +
-        SHIP_Shield + SHIP_HullBit1+SHIP_HullBit2 + SHIP_NumMultiplesBit1 + SHIP_NumMultiplesBit2 + SHIP_NumMultiplesBit3 + SHIP_NumMultiplesBit4 );
+  Flags &= ~( SHIP_IsHost + SHIP_Enable + SHIP_Invul + 
+              SHIP_PowerLevelBit1+SHIP_PowerLevelBit2 + 
+              SHIP_ModeBit1 + SHIP_ModeBit2 +
+              SHIP_Shield + SHIP_HullBit1+SHIP_HullBit2 + 
+              SHIP_NumMultiplesBit1 + SHIP_NumMultiplesBit2 + 
+              SHIP_NumMultiplesBit3 + SHIP_NumMultiplesBit4 );
+
   if( IsHost ) Flags |= SHIP_IsHost;
   if( Ships[ Player ].enable ) Flags |= SHIP_Enable;
   if( Ships[Player].InvulTimer ) Flags |= SHIP_Invul;
