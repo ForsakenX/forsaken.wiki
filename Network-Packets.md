@@ -69,6 +69,34 @@ typedef struct _VERYSHORTGLOBALSHIP
   int16         Bank;
   uint16        Move_Off_Scalar;
 } VERYSHORTGLOBALSHIP, *LPVERYSHORTGLOBALSHIP;
+
+uint32 BuildShipFlags( BYTE Player )
+{
+  uint32 Flags;
+
+  Flags = Ships[Player].Object.Flags;    // Flags
+
+  Flags &= ~( SHIP_IsHost + SHIP_Enable + SHIP_Invul + SHIP_PowerLevelBit1+SHIP_PowerLevelBit2 + SHIP_ModeBit1 + SHIP_ModeBit2 +
+        SHIP_Shield + SHIP_HullBit1+SHIP_HullBit2 + SHIP_NumMultiplesBit1 + SHIP_NumMultiplesBit2 + SHIP_NumMultiplesBit3 + SHIP_NumMultiplesBit4 );
+  if( IsHost ) Flags |= SHIP_IsHost;
+  if( Ships[ Player ].enable ) Flags |= SHIP_Enable;
+  if( Ships[Player].InvulTimer ) Flags |= SHIP_Invul;
+  Flags |= (Ships[Player].Object.PowerLevel&3) << SHIP_PowerLevel_Bit1;
+  Flags |= (Ships[Player].Object.Mode&3) << SHIP_Mode_Bit1;
+  if( Ships[Player].Object.Shield > 0.0F )
+  {
+    Flags |= SHIP_Shield;
+  }
+  if( Ships[Player].Object.Hull > 64.0F )
+  {
+    Flags |= SHIP_HullBit1+SHIP_HullBit2;
+  }else{
+    Flags |= ( (uint32) ( Ships[Player].Object.Hull * (1.0F/16.0F) ) ) << SHIP_Hull_Bit1;
+  }
+  Flags |= (Ships[ Player ].NumMultiples&15) << SHIP_NumMultiples_Bit1;
+  if( Ships[Player].headlights ) Flags |= SHIP_Light;
+  return Flags;
+}
 ```
 
 ## Descriptions
