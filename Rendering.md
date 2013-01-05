@@ -4,6 +4,16 @@
 2. Transparent objects are drawn with zbuffer writes disabled
 3. Orthogonal rendering last basically just text and 2d effects like lens flair
 
+## Particles - 2d Face Me Polys
+
+Various particle affects such as fire (explosions, pyro), smoke (ships, missiles), engine lights, trojax, pulsars, orbitals, and others are generally a texture with transparent/color-keyed pixels rendered to flat quads (two triangles) which can give the appearance of 3d object.  Things like smoke and pyro rotate and switch between different images (like a gif) to make it look random and more realistic.
+
+## Textures
+
+Level and Model textures simply use tu/tv as normal.
+
+Certain other textures like fonts, weapons, 2d-face-me polys (like bullets, fire, etc) use atlases (sprites) which are cut up based information in the the offset files.
+
 ## Color Keyed Textures
 
 Pure black pixels (rgb = 0) are considered transparent and discarded in the rendering pipeline.  This is heavily used by the game to create windows, bike wind shields, and anything else transparent.
