@@ -5,10 +5,10 @@ Detailed information on members of each packet can be found in networking.h
 Basic principles:
 
 1. main game data is marked as reliable
-* important game state data needs to be reliable
-* anything to do with pickups, joining the game, changing levels, stats etc.
+  * important game state data needs to be reliable
+  * anything to do with pickups, joining the game, changing levels, stats etc.
 2. primary/secondary/position updates are on their own channel and set to sequenced | unreliable
-* this creates a sub stream that will drop late pkts
+  * this creates a sub stream that will drop late pkts
 
 ```
 +-------------------------------------------------------------------------+
