@@ -26,4 +26,6 @@ Check out the [forsaken-libs](https://github.com/ForsakenX/forsaken-libs) run.sh
 
 But generally:
 
-   gdb --args ./projectx -chdir $px_folder
+```shell
+gdb --args ./projectx -chdir $px_folder
+```
