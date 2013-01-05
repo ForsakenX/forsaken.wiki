@@ -68,6 +68,18 @@ General layout of in game HUD:
 +-----------------------------------------------------------+
 ```
 
-DrawSimplePanel() // prints the ui in the above layout
+In game HUD rendering routines:
 
-PrintScoreSort(); // top left names
+```c
+DrawSimplePanel() // prints the ui in the above layout
+    PrintScoreSort(); // top left names
+```
+
+UI Rendering Pipeline:
+
+```c
+DisplayTitle() // top level routine
+  ProcessTextItems() // print title menu to screen
+    DisplayTextItem() // print actual text strings
+      DisplayTextCharacter() // print characters
+```
