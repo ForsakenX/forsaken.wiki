@@ -226,4 +226,25 @@ MainGame()
 	EndScene()
 	SetFOV( chosen_fov + fov_inc ); // nitro effect
 }
+
+ProcessShips()
+{
+    ModeControl[]
+    {
+
+      ShipMode0()
+      ShipMode1()
+      {
+        control_ship()
+      }
+
+      ShipMode2()
+      {
+        AnyKeyReleased()
+        control_ship()
+      }
+
+    }
+}
+
 ```
