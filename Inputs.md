@@ -217,4 +217,44 @@ IsKeyPressed()
   KEY_PRESSED()
 }
 
+SendGameMessage()
+{
+  QuickText
+  {
+    SendQuickText()
+    {
+      ReadInput()
+      QuickText /* reset */
+    }
+  }
+  QuickTextWhisper
+  {
+    SendQuickTextWhisper()
+    {
+      ReadInput()
+      QuickTextWhisper /* reset */
+    }
+  }
+}
+
+RenderScene()
+	ReadInputs()
+		PollJoystick()
+			/* read joystick information into globals */
+			/* there is some code here that should
+			   probably be moved some where else */
+
+  MainGame()
+	MainRoutines()
+		ProcessShips()
+			ReadJoystickInput()
+			key_pressed()
+			key_held()
+	MenuProcess()
+		/* read buffered keyboard
+		   read mouse events
+		   read joy events */
+
+	ProcessGameKeys()
+
 ```
