@@ -46,6 +46,14 @@
 +------------------------------------------------------+
 ```
 
+## Position / Bullet Packets
+
+Bullet packets also serve as position updates since ships can only ever shoot directly forward.
+
+> Note: Above these packets are marked un-reliable + sequenced since anything else would allow for very insane behavior with laggy or out of order packets (imagine seconds of bullets all appearing at same time or player jumping back and forth in time).  Because of this there can be dropped bullets meaning they may never see them at all...
+ 
+
+
 ## Descriptions
 
 MSG_UPDATE
@@ -170,8 +178,6 @@ MSG_INTERPOLATE
 MSG_VERYSHORTINTERPOLATE
 * used for cleaning a demo recorded with short packets on
 
-
------------------
 MSG_BIGPACKET
 * used in other messages to flag that the message is a big packet
 
