@@ -21,3 +21,5 @@ Welcome to the forsaken wiki!
 [[Inputs]]
 
 [[Pickups]]
+
+[[Physics]]
