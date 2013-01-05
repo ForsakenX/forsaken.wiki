@@ -1,5 +1,7 @@
 ## Table
 
+Detailed information on members of each packet can be found in networking.h
+
 ```
 +-------------------------------------------------------------------------+
 | NAME                          | BYTES | GUARANTEED | UNICAST |  CHANNEL |
@@ -51,8 +53,23 @@
 Bullet packets also serve as position updates since ships can only ever shoot directly forward.
 
 > Note: Above these packets are marked un-reliable + sequenced since anything else would allow for very insane behavior with laggy or out of order packets (imagine seconds of bullets all appearing at same time or player jumping back and forth in time).  Because of this there can be dropped bullets meaning they may never see them at all...
- 
 
+Structure of an update packet contains the following information:
+
+```c
+typedef struct _VERYSHORTGLOBALSHIP
+{
+  uint32        Flags;      // Flags Enable/Stealth/Turbo/PrimFire/SecFire/PrimToggle/SecToggle
+  BYTE          Status;     // tells us constantly what this ship is doing...
+  BYTE          GroupImIn;  // Group Im In
+  SHORTVECTOR   Pos;        // x , y , z position
+  SHORTVECTOR   Move_Off;   // Last MoveMent...x , y , z
+  SHORTVECTOR   Angle;      // Last Rotation..
+  SHORTQUAT     Quat;       // Final Quat...
+  int16         Bank;
+  uint16        Move_Off_Scalar;
+} VERYSHORTGLOBALSHIP, *LPVERYSHORTGLOBALSHIP;
+```
 
 ## Descriptions
 
