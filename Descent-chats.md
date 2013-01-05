@@ -1,6 +1,6 @@
-irc://irc.gamesurge.net/#descent3 Ran by http://descentbb.com
+[#descent3 @ irc.gamesurge.net](irc://irc.gamesurge.net/#descent3) Ran by http://descentbb.com
 
-irc://irc.blitzed.org/#kahn
+[#kahn @ irc.blitzed.org](irc://irc.blitzed.org/#kahn)
 
 [#descent @ descentforum.net](irc://descentforum.net/#descent)
 
