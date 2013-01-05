@@ -18,9 +18,6 @@ Join [#forsaken @ irc.freenode.net](irc://irc.freenode.net/#forsaken) with your 
 
 Or just use the web chat client: http://fly.thruhere.net/lobby
 
-## General Information
-
-
 ## Developer / Engine Info
 
 [[Debugging]]
