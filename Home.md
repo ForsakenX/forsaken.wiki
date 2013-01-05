@@ -10,7 +10,13 @@ https://github.com/ForsakenX
 
 https://github.com/ForsakenX/forsaken
 
-[[FAQ]]
+## Getting Help
+
+Check out the [[FAQ]].
+
+For real time chat join the chat described below.
+
+If all else fails email fskn.methods@gmail.com.
 
 ## Chat / Lobby
 
