@@ -1,8 +1,6 @@
+This list is not complete nor updated constantly.
+
 ```
-
-This list is not complete.
-
-
 NAME		Country		State		City		UTC		Email	
 
 
