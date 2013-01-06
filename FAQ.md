@@ -1,6 +1,6 @@
-## Download / Installation ?
+## How do I get ProjectX ?
 
-See: [[Download]]
+See: [[Download and Installation]]
 
 ## Request a Feature or Submit a Bug ?
 
