@@ -14,7 +14,7 @@ You can find more information at the following links:
 
 [Forsaken @ Twitter](https://twitter.com/ForsakenGame)
 
-[Original Forsaken @ WikiPedia](https://en.wikipedia.org/wiki/Forsaken_(video_game))
+[Original Forsaken @ WikiPedia](https://en.wikipedia.org/wiki/Forsaken_\(video_game\))
 
 
 ## Download and Installation ?
