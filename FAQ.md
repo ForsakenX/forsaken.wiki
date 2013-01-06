@@ -1,6 +1,6 @@
-## Download / Upgrading / New Textures ?
+## Download / Installation ?
 
-Currently the most updated version + textures can be found here: http://fly.thruhere.net/~silence/latest.html
+See: [[Download]]
 
 ## Request a Feature or Submit a Bug ?
 
