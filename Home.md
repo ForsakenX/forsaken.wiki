@@ -36,7 +36,7 @@ Join [#forsaken @ irc.freenode.net](irc://irc.freenode.net/#forsaken) with your 
 
 Or just use the web chat client: http://fly.thruhere.net/lobby
 
-Some of our friends can also be found in: [[Descent Chats]]
+Some of our friends can also be found in: [[Descent Info]]
 
 ## Developer / Engine Info
 
