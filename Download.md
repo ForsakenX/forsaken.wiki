@@ -17,8 +17,11 @@ Just download the new one from the following url and place it next to the old on
 
 http://fly.thruhere.net/~silence/download/versions
 
+### Data Files
 
+In the event that the data files are updated then normally a zip including the new/changed files will be provided that you can simply extract over the old folder.
 
+You may want to simply re-download the main zip from the "New Users" section.  You'll have to copy over config/* and pilots/* to the new folder.
 
 ## Mac OSX (beta)
 
