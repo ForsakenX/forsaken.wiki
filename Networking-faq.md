@@ -6,7 +6,7 @@ There is also the [[Troubleshooting FAQ]] for other issues.
 
 ## Why do I need to forward a port ?
 
-Forsaken does have a dedicated server it was always a peer-to-peer game meaning everyone connects to everyone in the game forming a mesh topology.
+Forsaken does NOT have a dedicated server it was always a peer-to-peer game meaning everyone connects to everyone in the game forming a mesh topology.
 
 This actually has a few benefits which is the reason we haven't changed it:
 
