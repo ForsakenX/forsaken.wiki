@@ -85,4 +85,4 @@ Forsaken Planet is a great resource: http://fly.thruhere.net/fsplanet
 ## Where can I get more general information about Forsaken ?
 
 * https://en.wikipedia.org/wiki/Forsaken_(video_game)  For general information on the game.
-* http://fly.thruhere.net/fsplanet for information on game play, single player, weapons, tactics and other information.
+* http://fly.thruhere.net/fsplanet game play, single player, weapons, tactics and other information.
