@@ -91,7 +91,7 @@ Check out [[Command Line]] for more information.
 Forsaken is currently used and tested by players on Linux, Mac, and Windows/Wine.
 
 * Linux - See the [[Linux FAQ]] for more information.
-* Mac OSX - READ the information on the mac download page: http://fly.thruhere.net/download
+* Mac OSX - READ the information on the mac download page: [[Download and Installation]]
 
 ## What changed from original Forsaken to this version?
 
