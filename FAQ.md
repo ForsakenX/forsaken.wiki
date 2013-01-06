@@ -10,9 +10,11 @@ There is also the [[Networking FAQ]] for network related issues.
 See: [[Download and Installation]]
 
 
+
 ## How do I request a feature or submit a bug ?
 
 Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
+
 
 
 ## How many people still play ?
@@ -20,9 +22,12 @@ Bugs and Feature Requests are in the [issue tracker](https://github.com/Forsaken
 A semi updated list is here: [[Players]]
 
 
+
 ## What is forsaken game play like ?
 
 Forsaken is generally considered a [six degrees of freedom](https://en.wikipedia.org/wiki/Six_degrees_of_freedom) / 360 shooter.  It was originally a clone of the Descent series with a different story line and emphasis on balanced weapons, fast arcade like feel, state of the art rendering (in it's day), tripple cording for faster flying.
+
+
 
 
 ## What games are similar to forsaken ?
@@ -42,24 +47,9 @@ See: [[Descent Info]]
 
 
 
-
-
-
 ## What key-names can I use in the pilots file ?
 
 [[Pilot KeyMaps]]
-
-
-
-## My wide screen monitor/tv seems stretched out ?
-
-You may need to pass -aspect:x:y on the command line to stop stretching.
-
-
-
-## My caps lock button doesn't work ?
-
-Set SDL_DISABLE_LOCK_KEYS=1 in your environment to make it act like a normal button.
 
 
 
