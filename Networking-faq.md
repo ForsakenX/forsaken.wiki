@@ -8,6 +8,10 @@ There is also the [[Troubleshooting FAQ]] for other issues.
 
 Forsaken does NOT have a dedicated server it was always a peer-to-peer game meaning everyone connects to everyone in the game forming a mesh topology.
 
+### what is ipv4, nat, and routers ?
+
+In the future this may become a mute point since [ipv6](https://en.wikipedia.org/wiki/IPv6) promisses to give every single device on the planet their own globally unique address.  The current [ipv4](https://en.wikipedia.org/wiki/IPv4) system has a much smaller address pool hence isp's generally only give you one internet ip address and charge for extra.  This is the main reason that [nat](https://en.wikipedia.org/wiki/Network_address_translation) based [routers](https://en.wikipedia.org/wiki/Router_(computing)) became so popular in homes.  They allow you to have your own private network that you can connect hundreds of devices to while the router brokers messages back and forth between internet and the home network.
+
 ### Benefits of peer-to-peer
 
 * you have a direct connection to every player so you see them at their best possible ping to you
@@ -22,9 +26,6 @@ Forsaken does NOT have a dedicated server it was always a peer-to-peer game mean
 * anyone but the first player that joins must also have their port open (because existing players are told to connect TO the new player)
 * there is no central authority on kills, physics, game events, etc so [split-brain](https://en.wikipedia.org/wiki/Split-brain_(computing)) issues are common and do happen (such as two players acquiring the same pickup at the same time)
 
-### Why is port forwarding required ?
-
-In the future this may become a mute point since [ipv6](https://en.wikipedia.org/wiki/IPv6) promisses to give every single device on the planet their own globally unique address.  The current [ipv4](https://en.wikipedia.org/wiki/IPv4) system has a much smaller address pool hence isp's generally only give you one internet ip address and charge for extra.  This is the main reason that routers and nat's became so popular in homes.
 
 
 ## How do I setup my router / port forward ?
