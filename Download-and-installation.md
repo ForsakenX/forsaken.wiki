@@ -4,6 +4,9 @@ Mac OSX users see the section further below.
 
 If you have any issues see the [[faq]].
 
+Linux users may also want to read the [[Linux-faq]].
+
+
 ## New Users (Linux and Windows)
 
 http://fly.thruhere.net/~silence/download/projectx.zip
