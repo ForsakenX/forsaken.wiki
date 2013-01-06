@@ -1,8 +1,12 @@
-This is the general FAQ.
+This is the general (non technical) FAQ.
 
-For any types of issues see the [[Troubleshooting FAQ]].
+FAQ's are broken up into the following sections:
 
-There is also the [[Networking FAQ]] for network related issues.
+* Main [[FAQ]]
+* [[Technical FAQ]]
+* [[Troubleshooting FAQ]]
+* [[Networking FAQ]]
+
 
 
 ## How do I play ProjectX ?
@@ -43,31 +47,6 @@ With that established Forsaken is most closely (in fact a clone) related to Desc
 Descent 3 was released after Forsaken and is probably the most similar since it includes tripple cording.
 
 See: [[Descent Info]]
-
-
-
-
-## What key-names can I use in the pilots file ?
-
-See the [[Pilot KeyMaps]] page.
-
-
-
-## Where is the keyboard shortcuts documented ?
-
-Check out [[Keyboard Shortcuts]] page for a list.
-
-
-
-## What command line switches are there ?
-
-Check out [[Command Line]] for more information.
-
-
-
-## What platforms does Forsaken/ProjectX run on?
-
-See: [[Download and Installation]]
 
 
 
