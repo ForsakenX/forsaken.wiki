@@ -77,7 +77,7 @@ We acquired the source code August 22nd 2007.
 
 
 
-## What changed from original Forsaken to this version ?
+## What changes have you done from the original Forsaken ?
 
 You can look at the [issue tracker](https://github.com/ForsakenX/forsaken/issues), [commit history](https://github.com/ForsakenX/forsaken/commits/master) and [Wiki](https://github.com/ForsakenX/forsaken/wiki) for detailed information.
 
