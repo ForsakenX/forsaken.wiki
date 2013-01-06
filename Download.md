@@ -1,0 +1,41 @@
+## New Users
+
+This full download includes all data files and executables for linux and windows.
+
+Mac OSX users see the section further below.
+
+http://fly.thruhere.net/~silence/download/projectx.zip
+
+
+## Upgrading Executable
+
+Data files aren't updated frequently so you usually only need to download a new executable.
+
+
+
+
+### Mac OSX (beta)
+
+64 bit OSX bundle (beta):
+
+  Download, unzip, and run the bundle:
+
+  http://fly.thruhere.net/~silence/download/versions/mac/PX.app.zip
+
+If that doesn't work then try the old way:
+
+  On the following page:
+
+    http://fly.thruhere.net/~silence/download/versions/mac/ 
+
+  Unzip the lib (32bit) or lib64 (64bit) folders to root path /
+
+  Place the osx executable into the main folder (from the "New Users" section above)
+
+If all else fails then install/run the windows version through wine:
+
+	You can install wine your self or through tools like mac-ports and home-brew.
+
+If you have any issues email fskn.methods@gmail.com
+
+	Include information like error messages, osx verison etc..
