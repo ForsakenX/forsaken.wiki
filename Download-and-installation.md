@@ -40,10 +40,12 @@ Unzip the lib (32bit) or lib64 (64bit) folders to root path /
 
 Place the osx executable into the main folder (from the "New Users" section above)
 
-### If all else fails then install/run the windows version through wine:
+### If all else fails then see the Wine section below
 
-You can install wine your self or through tools like mac-ports and home-brew.
+## Wine
 
-If you have any issues email fskn.methods@gmail.com
+Forsaken is fully compatible with http://www.winehq.org/ which lets you run windows applications on various other systems: Linux, BSD, Solaris and Mac OS X.
 
-Include information like error messages, osx verison etc..
+You can install wine through your systems package manager (mac users can use mac-ports or homebrew) or compile it your self.  Wine also has updated packages for various Linux distributions on their web site (http://www.winehq.org/download).
+
+If you have any issues email fskn.methods@gmail.com with information like error message and os verison etc..
