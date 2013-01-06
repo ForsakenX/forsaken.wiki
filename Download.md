@@ -1,3 +1,5 @@
+If you have any issues see the [[faq]].
+
 ## New Users
 
 This full download includes all data files and executables for linux and windows.
