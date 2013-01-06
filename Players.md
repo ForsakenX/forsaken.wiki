@@ -36,7 +36,7 @@ nevy		SE
 
 ## Old Players
 
-### An old list of players from MS Gaming Zone
+### MS Gaming Zone
 
 ```
 _1Wild_
