@@ -22,9 +22,8 @@ Yes just make sure you forward a different port for each system and remember tha
 See "How do I setup my router / port forward ?" for detailed information.
 
 
-## Lan Games
 
-### How do I host a game ?
+## How do I host a game ?
 
 Death Match -> Host
 
@@ -32,6 +31,12 @@ Also see above for information on setting up port forward...
 
 In network make sure you have "send tracker updates" other wise someone would need to know your ip/hostname to join your game.
 
+
+
+
+## Lan Games
+
+Following information pertains to hosting lan games.
 
 
 ### How do I join a game ?
