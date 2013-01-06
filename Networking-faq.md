@@ -16,6 +16,14 @@ This actually has a few benefits which is the reason we haven't changed it:
 * no dedicated server needs to be maintained or ran by any person / organization
 * the host can drop out at any time and the other players continue on
 
+There is also a few down sides:
+
+* the host must have a port open/forwarded on their firewall/router to allow incoming traffic
+* anyone but the first player that joins must also have their port open (because existing players are told to connect TO the new player)
+* there is no central authority on kills, physics, game events, etc so [split-brain](https://en.wikipedia.org/wiki/Split-brain_(computing)) issues are common and do happen (such as two players acquiring the same pickup at the same time)
+
+In the future this may become a mute point since [ipv6](https://en.wikipedia.org/wiki/IPv6) promisses to give every single device on the planet their own globally unique address.  The current [ipv4](https://en.wikipedia.org/wiki/IPv4) system has a much smaller address pool hence isp's generally only give you one internet ip address and charge for extra.  This is the main reason that routers and nat's became so popular in homes.
+
 
 ## How do I setup my router / port forward ?
 
