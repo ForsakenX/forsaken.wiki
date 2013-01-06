@@ -49,7 +49,7 @@ See: [[Descent Info]]
 
 ## What key-names can I use in the pilots file ?
 
-[[Pilot KeyMaps]]
+See the [[Pilot KeyMaps]] page.
 
 
 
