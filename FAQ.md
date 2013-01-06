@@ -80,3 +80,8 @@ http://fly.thruhere.net/fsplanet
 ## Where can I get information that pertains to the original (cd) Forsaken ?
 
 Forsaken Planet is a great resource: http://fly.thruhere.net/fsplanet
+
+
+## Other information
+
+Checkout [Forsaken Planet](http://fly.thruhere.net/fsplanet) for information on game play, single player, weapons, tactics and other information.
