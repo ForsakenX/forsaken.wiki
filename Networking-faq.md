@@ -4,6 +4,18 @@ There is also the [[Troubleshooting FAQ]] for other issues.
 
 
 
+## Why do I need to forward a port ?
+
+Forsaken does have a dedicated server it was always a peer-to-peer game meaning everyone connects to everyone in the game forming a mesh topology.
+
+This actually has a few benefits which is the reason we haven't changed it:
+
+* you have a direct connection to every player so you see them at their best ping
+* you don't have a to proxy messages all the way to the server and back
+* nobody has an disadvantage by being farther from the server
+* no dedicated server needs to be maintained or ran by any person / organization
+* the host can drop out at any time and the other players continue on
+
 
 ## How do I setup my router / port forward ?
 
