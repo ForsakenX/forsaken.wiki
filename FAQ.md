@@ -79,4 +79,4 @@ http://fly.thruhere.net/fsplanet/links.htm
 
 ## Where can I get information that pertains to the original (cd) Forsaken ?
 
-Forsaken Planet (in the list of links above) is a great resource.
+Forsaken Planet is a great resource: http://fly.thruhere.net/fsplanet
