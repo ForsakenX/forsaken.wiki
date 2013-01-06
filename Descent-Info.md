@@ -1,5 +1,7 @@
 Forsaken and Descent being very similar games share some players.
 
+https://en.wikipedia.org/wiki/Descent_(video_game)
+
 
 ## Communities
 
@@ -39,9 +41,3 @@ http://dxx-rebirth.com
 ### Open Descent Foundation
 
 http://www.odf-online.org
-
-## Other Links
-
-https://en.wikipedia.org/wiki/Descent_(video_game)
-
-http://www.descent3.com/
