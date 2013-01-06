@@ -22,8 +22,9 @@ Yes just make sure you forward a different port for each system and remember tha
 See "How do I setup my router / port forward ?" for detailed information.
 
 
+## Lan Games
 
-## How do I host a game ?
+### How do I host a game ?
 
 Death Match -> Host
 
@@ -33,14 +34,14 @@ In network make sure you have "send tracker updates" other wise someone would ne
 
 
 
-## How do I join a game ?
+### How do I join a game ?
 
 First see above for information on setting up port forward...
 
 
 
 
-## How come I can get in as the first player only ?
+### How come I can get in as the first player only ?
 
 There is an exception when joining as the first player in which case you'll get in even without your port forwarded.
 
@@ -50,13 +51,13 @@ This works because of the same reason your allowed to visit any web page (the ho
 
 
 
-## How do I join/host a lan game ?
+### How do I join/host a lan game ?
 
 Proceed as you normally would and hopefully it will just work.
 
 
 
-## I can't join a lan game from the built in game list ?
+### I can't join a lan game from the built in game list ?
 
 If the game isn't in the list then see the "How do I host a game ?" section above.
 
@@ -69,9 +70,8 @@ You can also type in the lan ip of the host to join.
 
 
 
-## Can internet players join my lan game ?
+### Can internet players join my lan game ?
 
 The easiest way is to have your local players join first and it should work just fine (there is an faq entry above that explains why).
 
 If your lan players had to join your private lan address then they MUST join first...  If you want them to be able to join later then they need to have their ports forwarded properly to each pc, see the "Can I setup multiple pc's behind a firewall / router ?" entry earlier.
-
