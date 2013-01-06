@@ -31,6 +31,6 @@ See: [[Download and Installation]]
 
 ## It's really hard to see some players can I remap them ?
 
-Under the data folder simply move the data/models folder simply copy one biker file over another.
+In the data/models folder simply copy one set of biker files over another.
 
-For instance copying the various hk*mxa files over the corresponding sbr*mxa files will remap beard to hk5.
+For instance copying the various hk*.mxa files over the corresponding sbr*.mxa files will remap beard to hk5.
