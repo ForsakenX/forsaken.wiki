@@ -10,7 +10,7 @@ Forsaken does NOT have a dedicated server it was always a peer-to-peer game mean
 
 This actually has a few benefits which is the reason we haven't changed it:
 
-* you have a direct connection to every player so you see them at their best ping
+* you have a direct connection to every player so you see them at their best possible ping to you
 * you don't have a to proxy messages all the way to the server and back
 * nobody has an disadvantage by being farther from the server
 * no dedicated server needs to be maintained or ran by any person / organization
