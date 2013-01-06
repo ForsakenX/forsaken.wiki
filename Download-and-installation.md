@@ -1,5 +1,3 @@
-## Basics
-
 The full download in the "New Users" section includes all data files and executables for linux and windows.
 
 Mac OSX users see the section further below.
