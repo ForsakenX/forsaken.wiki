@@ -1,9 +1,9 @@
-Forsaken and Descent being very similar games share some players.
-
 https://en.wikipedia.org/wiki/Descent_(video_game)
 
 
 ## Communities
+
+Forsaken and Descent being very similar games share some players.
 
 Here is a list of Descent communities they may frequent.
 
