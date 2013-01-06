@@ -15,10 +15,9 @@ You can find more information at the following links:
 [Forsaken @ Twitter](https://twitter.com/ForsakenGame)
 
 
-## Download / Upgrading / New Textures ?
+## Download and Installation ?
 
-Currently the most updated version + textures can be found here: http://fly.thruhere.net/~silence/latest.html
-
+See the [[faq]].
 
 
 ## Getting Help
