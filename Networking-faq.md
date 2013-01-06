@@ -1,7 +1,9 @@
-See the top level [[FAQ]] for other information.
+FAQ's are broken up into the following sections:
 
-There is also the [[Troubleshooting FAQ]] for other issues.
-
+* Main [[FAQ]]
+* [[Technical FAQ]]
+* [[Troubleshooting FAQ]]
+* [[Networking FAQ]]
 
 
 ## Why do I need to forward a port ?
