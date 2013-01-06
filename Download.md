@@ -7,9 +7,15 @@ Mac OSX users see the section further below.
 http://fly.thruhere.net/~silence/download/projectx.zip
 
 
-## Upgrading Executable
+## Upgrading
+
+### Executable
 
 Data files aren't updated frequently so you usually only need to download a new executable.
+
+Just download the new one from the following url and place it next to the old one (in the projectx/forsaken folder).
+
+http://fly.thruhere.net/~silence/download/versions
 
 
 
