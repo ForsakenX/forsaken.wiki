@@ -10,7 +10,7 @@ Forsaken does NOT have a dedicated server it was always a peer-to-peer game mean
 
 ### What is ipv4, nat, and routers ?
 
-In the future this may become a mute point since [ipv6](https://en.wikipedia.org/wiki/IPv6) promisses to give every single device on the planet their own globally unique address.  The current [ipv4](https://en.wikipedia.org/wiki/IPv4) system has a much smaller address pool hence isp's generally only give you one internet ip address and charge for extra.  This is the main reason that [nat](https://en.wikipedia.org/wiki/Network_address_translation) based [routers](https://en.wikipedia.org/wiki/Router_(computing)) became so popular in homes.  They allow you to have your own private network that you can connect hundreds of devices to while the router brokers messages back and forth between internet and the home network.
+In the future this may become a mute point since [ipv6](https://en.wikipedia.org/wiki/IPv6) promisses to give every single device on the planet their own globally unique address.  The current [ipv4](https://en.wikipedia.org/wiki/IPv4) system has a much smaller address pool hence [isp's](https://en.wikipedia.org/wiki/Internet_service_provider) generally only give you one internet ip address and charge for extra.  This is the main reason that [nat](https://en.wikipedia.org/wiki/Network_address_translation) based [routers](https://en.wikipedia.org/wiki/Router_(computing)) became so popular in homes.  They allow you to have your own private network that you can connect hundreds of devices to while the router brokers messages back and forth between internet and the home network.
 
 ### Benefits of peer-to-peer
 
