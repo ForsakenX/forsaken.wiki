@@ -3,14 +3,6 @@ See the top level [[FAQ]] for other information.
 There is also the [[Troubleshooting FAQ]] for other issues.
 
 
-## Are there any other Forsaken related sites ?
-
-* http://fly.thruhere.net/fsplanet - Old site kept alive since it contains information and downloads for the original Forsaken
-* https://en.wikipedia.org/wiki/Forsaken_(video_game) - Information on wikipedia about original Forsaken.
-* http://www.webincredibles.com/forsaken/ - A site built by one of the Forsaken players.
-* http://www.thc-clan.de - A clan that use to play Forsaken and may still have some info up.
-
-
 ## How do I play lan games ?
 
 Generally just try it out first and see if you have issues.
