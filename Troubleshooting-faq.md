@@ -1,4 +1,4 @@
-Also see the top level [[FAQ]].
+See the top level [[FAQ]] for other information.
 
 There is also the [[Networking FAQ]] for network related issues.
 
