@@ -1,13 +1,14 @@
+## Basics
+
+The full download in the "New Users" section includes all data files and executables for linux and windows.
+
+Mac OSX users see the section further below.
+
 If you have any issues see the [[faq]].
 
 ## New Users
 
-This full download includes all data files and executables for linux and windows.
-
-Mac OSX users see the section further below.
-
 http://fly.thruhere.net/~silence/download/projectx.zip
-
 
 ## Upgrading
 
