@@ -1,4 +1,4 @@
-Also see the top level [[FAQ]] for more information.
+See the top level [[FAQ]] for other information.
 
 There is also the [[Troubleshooting FAQ]] for other issues.
 
