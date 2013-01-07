@@ -33,7 +33,7 @@ You may want to simply re-download the main zip from the "New Users" section.  Y
 
 Download, unzip, and run the bundle:
 
-http://fly.thruhere.net/~silence/download/versions/mac/PX.app.zip
+http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip
 
 ### If that doesn't work then try the old way:
 
