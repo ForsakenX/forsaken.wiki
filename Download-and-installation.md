@@ -29,10 +29,11 @@ You may want to simply re-download the main zip from the "New Users" section.  Y
 
 ## Mac OSX (beta)
 
-### 64 bit OSX bundle (beta):
+### OSX bundle (beta):
 
 Download, unzip, and run the bundle:
 
+http://fly.thruhere.net/~silence/download/versions/mac/PX32.app.zip
 http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip
 
 ### If that doesn't work then try the old way:
@@ -43,7 +44,12 @@ Unzip the lib (32bit) or lib64 (64bit) folders to root path /
 
 Place the osx executable into the main folder (from the "New Users" section above)
 
-### If all else fails then see the Wine section below
+### If all else fails
+
+Forsaken runs great through wine on osx so see the section below.
+
+We haven't tried to use wine bundler yet but may do so in the future.
+
 
 ## Wine
 
