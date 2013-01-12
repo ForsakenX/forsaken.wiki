@@ -2,11 +2,6 @@ Welcome to the forsaken wiki!
 
 Please see the [[FAQ]] for any questions.
 
-For real time help join the chat.
-
-If all else fails email fskn.methods@gmail.com.
-
-
 
 
 ## Chat / Lobby
