@@ -26,3 +26,6 @@ This variable is used in many calculations.
 
 It's most likely the unit of measurement used for the coordinate system (need to document this).
 
+## BSP Trees and Level Groups
+
+You can read more information on the [[Rendering]] page.
