@@ -41,12 +41,23 @@ You can find more information at the following links:
 
 ## Related Projects
 
-[Methods](https://github.com/chino) hosts [ProjectX Ruby](https://github.com/chino/pxr) and [ProjectX WebGL](https://github.com/chino/pxwgl-net) which are two prototype engines that are capable of rendering Forsaken levels, weapons, players, etc with networking and other features..
+[Methods](https://github.com/chino) hosts two prototype engines:
+* [ProjectX Ruby](https://github.com/chino/pxr)
+* [ProjectX WebGL](https://github.com/chino/pxwgl-net) 
 
-Lion also built an engine in c/lua called [6dof](http://fly.thruhere.net/~lion/6dof/main).  Here is some [images](http://fly.thruhere.net/~lion/images/6dof/), [videos](http://fly.thruhere.net/~lion/videos), another video of [6dof in Forsaken's ship level with anaglyphic 3d rendering](https://www.youtube.com/watch?feature=player_embedded&v=BkTBOKXZAJc).  Here is a [download link](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz) with for a demo.  Here is some forum posts on odf about it [1](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz) [2](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1952) [3](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1956) [4](http://www.odf-online.org/forum/viewtopic.php?f=13&t=81).
+Lion also built [6dof](http://fly.thruhere.net/~lion/6dof/main/doc/README.html):
+* [images](http://fly.thruhere.net/~lion/images/6dof/)
+* [download](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
+* videos: [1](http://fly.thruhere.net/~lion/videos) [2](https://www.youtube.com/watch?feature=player_embedded&v=BkTBOKXZAJc).
+* forum posts:
+[1](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
+[2](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1952)
+[3](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1956)
+[4](http://www.odf-online.org/forum/viewtopic.php?f=13&t=81).
 
-There is a [blender.org](http://blender.org) [import script](https://github.com/ForsakenX/forsaken-utils/tree/master/blender) and also a [demo of flying through Forsaken's Ship level](https://www.youtube.com/watch?feature=player_embedded&v=dOu4ZFZAJq4).  The main idea is to use Blender as a modelor and level editor eventually.
-
+There is also some support for [blender.org](http://blender.org) which could be the start of a Forsaken modeler / level editor:
+* [video](https://www.youtube.com/watch?feature=player_embedded&v=dOu4ZFZAJq4)
+* [import script](https://github.com/ForsakenX/forsaken-utils/tree/master/blender)
 
 
 ## Developer / Engine Info
