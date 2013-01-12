@@ -35,7 +35,7 @@ Forsaken is generally considered a [six degrees of freedom](https://en.wikipedia
 
 ## Forsaken level Walk Throughs ?
 
-[Silence's Videos @ YouTube](https://www.youtube.com/user/fleshmorph)
+[Silence's Videos and Walk Throughs @ YouTube](https://www.youtube.com/user/fleshmorph)
 
 
 
