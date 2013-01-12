@@ -16,6 +16,12 @@ You can find more information at the following links:
 
 [Original Forsaken @ WikiPedia](https://en.wikipedia.org/wiki/Forsaken_%28video_game%29)
 
+[Silence's Videos @ YouTube](https://www.youtube.com/user/fleshmorph)
+
+[Method's Videos @ YouTube](https://www.youtube.com/user/mrdanielaquino)
+
+[Method's Web Gallery @ Picassa](https://picasaweb.google.com/108295825517655541338/Forsaken6dof)
+
 
 ## Download and Installation ?
 
