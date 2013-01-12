@@ -21,7 +21,9 @@ Where level groups touch they form a planar polygon surface called a portal.  Th
 
 ## BSP Trees
 
-See [[Physics]]
+Bsp trees are only used for Level Collisions and have nothing to do with rendering in Forsaken.
+
+See [[Physics]] for more information.
 
 ## Particles - 2d Face Me Polys
 
