@@ -1,6 +1,6 @@
 Welcome to the forsaken wiki!
 
-Please see the [[FAQ]] for all any questions.
+Please see the [[FAQ]] for any questions.
 
 Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
 
