@@ -25,7 +25,7 @@ You can find more information at the following links:
 
 ## Download and Installation ?
 
-See the [[faq]].
+See the [[FAQ]].
 
 
 ## Getting Help
