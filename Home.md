@@ -36,14 +36,7 @@ Lion also built an engine in c/lua called "6dof".
 There is a [blender.org](http://blender.org) [import script](https://github.com/ForsakenX/forsaken-utils/tree/master/blender) and also a [demo of flying through Forsaken's Ship level](https://www.youtube.com/watch?feature=player_embedded&v=dOu4ZFZAJq4).  The main idea is to use Blender as a modelor and level editor eventually.
 
 
-## Download and Installation ?
-
-See the [[FAQ]].
-
-
 ## Getting Help
-
-Check out the [[FAQ]].
 
 Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
 
