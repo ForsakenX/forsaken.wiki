@@ -269,3 +269,7 @@ In classic lighting mode each render object has original vertices backed up and 
 Forsaken currently only supports basic lights (go out in all directions) and spot lights (have a given direction and arc defining their cone).
 
 See render_* lights* and other files for more information.
+
+Here is a good comparison:
+
+https://gist.github.com/74b4204676c7ea4d56ac
