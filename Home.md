@@ -6,9 +6,9 @@ Please see the [[FAQ]] for any questions.
 
 ## Chat / Lobby
 
-Join [#forsaken @ irc.freenode.net](irc://irc.freenode.net/#forsaken) with your favorite irc client.
+Join through the web portal: http://fly.thruhere.net/lobby
 
-Or just use the web chat client: http://fly.thruhere.net/lobby
+Or click [#forsaken @ irc.freenode.net](irc://irc.freenode.net/#forsaken) to join with your irc client.
 
 Some of our friends can also be found in: [[Descent Info]]
 
