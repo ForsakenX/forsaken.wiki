@@ -1,5 +1,9 @@
 Welcome to the forsaken wiki!
 
+Please see the [[FAQ]] for all any questions.
+
+
+
 ## General Information
 
 You can find more information at the following links:
