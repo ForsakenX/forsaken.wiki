@@ -21,7 +21,7 @@ Where level groups touch they form a planar polygon surface called a portal.  Th
 
 ## BSP Trees
 
-> Note that Forsaken only uses BSP trees for determining if something is inside/outside of a level group.  BSP Trees used in this fashion as called bounding bsp volumes and are not used for any type of render sorting, culling, of polys etc.. 
+See [[Physics]]
 
 ## Particles - 2d Face Me Polys
 
