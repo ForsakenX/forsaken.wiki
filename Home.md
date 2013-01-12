@@ -2,8 +2,6 @@ Welcome to the forsaken wiki!
 
 Please see the [[FAQ]] for any questions.
 
-Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
-
 For real time help join the chat.
 
 If all else fails email fskn.methods@gmail.com.
