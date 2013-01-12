@@ -3,7 +3,6 @@ This is the general (non technical) FAQ.
 FAQ's are broken up into the following sections:
 
 * Main [[FAQ]]
-* [[Porting FAQ]]
 * [[Technical FAQ]]
 * [[Troubleshooting FAQ]]
 * [[Networking FAQ]]
