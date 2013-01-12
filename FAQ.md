@@ -33,6 +33,12 @@ Forsaken is generally considered a [six degrees of freedom](https://en.wikipedia
 
 
 
+## Forsaken level Walk Throughs ?
+
+[Silence's Videos @ YouTube](https://www.youtube.com/user/fleshmorph)
+
+
+
 
 ## What games are similar to forsaken ?
 
