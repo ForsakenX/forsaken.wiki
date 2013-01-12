@@ -23,6 +23,15 @@ You can find more information at the following links:
 [Method's Web Gallery @ Picassa](https://picasaweb.google.com/108295825517655541338/Forsaken6dof)
 
 
+## Related Projects ?
+
+[Methods](https://github.com/chino) hosts [ProjectX Ruby](https://github.com/chino/pxr) and [ProjectX WebGL](https://github.com/chino/pxwgl-net) which are two prototype engines that are capable of rendering Forsaken levels, weapons, players, etc with networking and other features..
+
+Lion also built an engine in c/lua called "6dof".
+
+There is a [blender.org](http://blender.org) [import script](https://github.com/ForsakenX/forsaken-utils/tree/master/blender) and also a [demo of flying through Forsaken's Ship level](https://www.youtube.com/watch?feature=player_embedded&v=dOu4ZFZAJq4).  The main idea is to use Blender as a modelor and level editor eventually.
+
+
 ## Download and Installation ?
 
 See the [[FAQ]].
