@@ -1,6 +1,6 @@
 Welcome to the forsaken wiki!
 
-Please see the [[FAQ]] for any questions.
+See the [[QuickStart]] guide and [[FAQ]] for any questions.
 
 
 
