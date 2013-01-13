@@ -1,4 +1,4 @@
-Join through the web portal: http://fly.thruhere.net/lobby
+Join through the web portal: http://forsakenx.github.com/lobby/
 
 Or click [#forsaken @ irc.freenode.net](irc://irc.freenode.net/#forsaken) to join with your irc client.
 
