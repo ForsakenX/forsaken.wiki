@@ -36,10 +36,6 @@ nevy		SE
 
 ## Old Players
 
-### Old player photos
-
-A gallery of old player photos: http://forsakenx.github.com/people/
-
 ### A list from MS Gaming Zone
 
 ```
