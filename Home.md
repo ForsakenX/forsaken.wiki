@@ -34,6 +34,8 @@ See the [[Development]] and [[Porting Info]] sections for detailed information o
 
 ## Related Projects
 
+These are new prototype engines being build by the developers.
+
 [Methods](https://github.com/chino) hosts two prototype engines:
 * [ProjectX Ruby](https://github.com/chino/pxr)
 * [ProjectX WebGL](https://github.com/chino/pxwgl-net) 
