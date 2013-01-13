@@ -1,8 +1,6 @@
-Be sure to follow the links to more detailed information if you have any issues.
-
 For issues, trouble shooting, and common questions see the [[FAQ]].
 
-This is a synopsis of:
+This is synopsis of:
 
 * [[Download and Installation]]
 * [[Networking FAQ]]
