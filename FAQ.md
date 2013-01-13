@@ -33,6 +33,12 @@ A semi updated list is here: [[Players]]
 
 We acquired the source code August 22nd 2007.
 
+For more information see [[Porting Info]].
+
+
+## Where can I read information on the game engine internals ?
+
+See [[Development]].
 
 
 ## What changes have you done from the original Forsaken ?
