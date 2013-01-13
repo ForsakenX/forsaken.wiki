@@ -29,11 +29,9 @@ A semi updated list is here: [[Players]]
 
 
 
-## How long have we been working on Forsaken source ?
+## Where can I get information on the Forsaken Port ?
 
-We acquired the source code August 22nd 2007.
-
-For more information see [[Porting Info]].
+See [[Porting Info]].
 
 
 
