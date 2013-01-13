@@ -71,7 +71,7 @@ Descent 3 was released after Forsaken and is probably the most similar since it 
 
 See: [[Descent Info]]
 
-Also see Related Projects on the [main page](https://github.com/ForsakenX/forsaken/wiki).
+Also see Related Projects on the [[Home]] page.
 
 
 
