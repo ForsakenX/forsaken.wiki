@@ -2,9 +2,12 @@ Be sure to follow the links to more detailed information if you have any issues.
 
 For issues, trouble shooting, and common questions see the [[FAQ]].
 
-# Installation
+This is a synopsis of:
 
-See [[Download and Installation]].
+* [[Download and Installation]]
+* [[Networking FAQ]]
+
+# Installation
 
 New users:
 
@@ -27,5 +30,3 @@ Returning users:
 # Multiplayer / Online Gaming
 
 You only have to open or forward port 2300 UDP.
-
-See the [[Networking FAQ]].
