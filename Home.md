@@ -67,7 +67,7 @@ List of contributors to ForsakenX: [[Credits]]
 
 You can find more information at the following links:
 
-[Forsaken Web Site](http://fly.thruhere.net)
+[Forsaken Web Site](http://forsakenx.github.com/)
 
 [ForsakenX Group](https://github.com/ForsakenX)
 
