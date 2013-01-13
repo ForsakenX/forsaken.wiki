@@ -14,7 +14,20 @@ Forsaken is generally described as a 6DoF (Degrees of Freedom) first person shoo
 [Forsaken Planet](http://fly.thruhere.net/fsplanet) is still a great resource on game play information.  It covers single/multiplayer modes, weapons, and some basic tactics.
 
 
-## Links
+## Development
+
+It is now actively maintained by the player community.
+
+The code base is a fork of the final patch release with various bug fixes and new features.
+
+It has been fully ported to run on cross platform technologies and currently officially supports Linux, MacOSX and Windows.
+
+We are also working to replace the original data pack with new textures, sounds and other assets.
+
+See the [[Development]] section for detailed information on the Forsaken engine.
+
+
+## External Links
 
 You can find more information at the following links:
 
@@ -63,12 +76,6 @@ There is also a prototype using [Blender](http://blender.org) game engine:
 ## History / Porting Info
 
 Information on the [[Porting Info]] page.
-
-
-
-## Developer / Engine Info
-
-Forsaken [[Development]] information.
 
 
 
