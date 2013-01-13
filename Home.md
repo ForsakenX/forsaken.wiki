@@ -7,8 +7,14 @@ Join the [[Chat]] to talk to us..
 
 
 
+## Info
 
-## General Links
+Forsaken is generally described as a 6DoF (Degrees of Freedom) first person shooter.  Meaning players can move in any direction and rotate along any axis, without being affected by gravity.  Only a few games of this type have ever been created, namely Forsaken and the Descent series.
+
+[Forsaken Planet](http://fly.thruhere.net/fsplanet) is still a great resource on game play information.  It covers single/multiplayer modes, weapons, and some basic tactics.
+
+
+## Links
 
 You can find more information at the following links:
 
