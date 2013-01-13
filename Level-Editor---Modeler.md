@@ -14,7 +14,7 @@ It's currently written to load from json file formats that are exported using PX
 
 You can see a [video](https://www.youtube.com/watch?feature=player_embedded&v=dOu4ZFZAJq4) of the prototype which uses Blender Game Engine allowing you to fly through Forsaken's Ship level with full collision detection provided by Bullet and real mouse/keyboard inputs.
 
-## Milestone
+## Roadmap
 
 There is a milestone setup for organizing further development:
 
