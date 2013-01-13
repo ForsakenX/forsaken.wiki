@@ -1,5 +1,7 @@
 Information and history on the Forsaken port.
 
+More information is also available in the [[Development]] area.
+
 
 # History
 
@@ -8,7 +10,7 @@ Forsaken was developed by Probe Entertainment a division of Acclaim Entertainmen
 
 # Present
 
-It is now actively maintained by the active player community.
+It is now actively maintained by the active player [community](https://github.com/ForsakenX).
 
 The code base is a fork of the final patch release with various hidden features exposed, bug fixes, additions and reversals of unpopular changes that appeared in the patch (speed reduction and weapon strength changes).
 
@@ -17,31 +19,58 @@ The code base is a fork of the final patch release with various hidden features 
 
 It has been ported to cross platform technologies allowing it to run natively on many operating systems and architectures.
 
+
+
 ## Platform / Inputs
 
-The game now communicates with the operating system via SDL, which has a growing list of supported systems:
+The game now communicates with the operating system via [SDL](http://www.libsdl.org/), which has a growing list of supported systems:
 
-Windows, Mac OS X, Linux, IPhone, the PSP, Syllable, Haiku/BeOS, OpenVMS, WebOS, MorphOS, AmigaOS, and AmigaOS 5.
+Windows, MacOSX, Linux, IPhone, the PSP, Syllable, Haiku/BeOS, OpenVMS, WebOS, MorphOS, AmigaOS, and AmigaOS 5.
 
-## Building
+There is also unofficial ports of SDL to xbox, emscripten, chrome native client, pandora hand held and many others.
 
-The game is currently compiled using gcc and mingw but has in the past been compiled with winegcc and visual studios 2008/10.
 
-There is currently no 64bit builds, although you can easily play on a 64bit OS by simply installing 32bit libraries or using the pre-compiled static builds that include the 32 bit libraries into the binary.
 
-Mac is fully supported but only through Wine because there is no other way to cross compile using gcc and access opengl acceleration.
+### Supported Platforms
+
+Forsaken currently only supports Linux, MacOSX, and Windows/Wine.
 
 The community is also responsible for a few patches added to Wine that allowed the original directx6 game to run perfectly!
 
+See [[Download and Installation]].
+
+
+
+
+## Building
+
+Forsaken originally was written for Microsoft Visual Studios but has since then been ported to numerous compilers.
+
+See [[Compiling]].
+
+
+
 ## Graphics
 
-Rendering was ported to OpenGL and D3D9.
+Rendering was ported from D3D6 to D3D9 and then OpenGL.
+
+> Note: D3D9 versions have not been released in quite some time since our main Developers use MinGW to build from unix systems and the OpenGL versions are in more active development.
+
+See [[Rendering]].
+
+## Shaders
 
 An OpenGL3 version is also supported with some development efforts being directed towards moving the lighting system and other effects onto the GPU.
 
+## Stereo (3d rendering)
+
+Forsaken now supports rendering in 3d using Anaglyphic (colored) and half resolution tricks.  There is development in the works to add full resolution 1080p stereo using hdmi standards.
+
+
+
 ## Audio
 
-The game now uses OpenAL Soft for cross platform sound API.
+The game now uses OpenAL Soft for a cross platform sound API.
 
 Although it's still based on panning and volume control to simulate the 3d environment.
 
@@ -49,28 +78,44 @@ Efforts are in work to soon use OpenAL's built in 3d sound support.
 
 This has many benefits some of which are:
 
-surround sound, doppler effect, and better environmental effects (such as being submerged in water).
+* surround sound
+* doppler effects
+* environmental effects (under water)
+
+See [[Sound]].
+
+
 
 ## Networking
 
 ProjectX was ported to a custom, peer-to-peer library written on top of Enet.
 
-### Routers / Firewalls
+See [[Networking]] for information on the protocol and network packets.
 
-The game always has been and will most likely always be peer-to-peer.
+There is also a [milestone](https://github.com/ForsakenX/forsaken/issues?milestone=2&state=open) for pushing the networking to even better performance, stability and security.
 
-This has the side affect that players must forward/open their game port (default: 2300 UDP) to their gaming machine. Multiple computers are supported by forwarding a different port for each one.
+Also see the [[Networking FAQ]] for information on routers/firewalls.
 
-This wasn't needed back in 1998 because nobody had routers and most people were directly connected to the internet using 56k modems without any firewall! Today however internet providers generally embed a router right into their modems. But majority of these users have no idea that they even have one much less how to configure them! There is also those that may be in a public access location such as a hotel or coffee shop. Hence this is basically the only issue players have with setting up the game. Today we are actually in a period of migration to ipv6 which will remove the need for NAT effectively fixing the problem. This is not a bug in the game but more a bug in the player / industry.
 
-One of the features designed into the game is the first player to join a game does NOT require their port to be forwarded. This is because players connect to the host just like you connect to web sites and because *existing players connect to new players* in the exact same way. Thus the first player to join a game never requires someone to connect to them. Obviously though if you leave the game you won't have much success getting back in and everyone has to work together so that you join first.
 
-Until that time we are looking into having the host support proxying of players. Although this has the downside of increasing the latency and bandwidth it will in the short term make the game more inviting. Support for upnp and other protocols are also being looked into which allows the game to talk to the router to temporarly negotiate a port on the fly.
 
 ## Bots / AI
 
-There has been some work done on making some better bots. This is still in development though. An interesting idea is to support pitting bot programs written by users against each other and other human players. Much like c-robots and it's descendants.
+There has been some work done on making some better bots and it's at a level that is definitively playable in fact it's commonly added to multiplayer games because it adds some competition.
+
+
+
+### User Created Bots
+
+An interesting idea that we would like to support is user developed bots.
+
+Much like c-robots and it's descendants.
+
+
+
 
 ## Level Editor
+
+There is some work towards using [Blender](http://blender.org) for this purpose.
 
 See [[Level Editor and Modeling Tools]]
