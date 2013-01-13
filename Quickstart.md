@@ -28,3 +28,16 @@ Returning users:
 # Multiplayer / Online Gaming
 
 You only have to open or forward port 2300 UDP.
+
+Go to "Death Match" -> "Join Game" and select a game in the list.
+
+If there is no game join the [[Chat]] and get one started!
+
+
+
+# Player Setup
+
+Go to "Setup Biker" -> "Select Bike" and run through the menus.
+
+
+# Single player
