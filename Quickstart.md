@@ -2,23 +2,25 @@ Be sure to follow the links to more detailed information if you have any issues.
 
 For issues, trouble shooting, and common questions see the [[FAQ]].
 
-# New Users - Download and Installation
+# Installation
 
-## Linux and Windows users
+See [[Download and Installation]].
 
-Click the download link in the "New Users" section on the [[Download and Installation]] page.
+In short new users:
 
-## Mac users
+[Linux and Windows Users](http://fly.thruhere.net/~silence/download/projectx.zip)
+[32bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX32.app.zip)
+[64bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip)
 
-Get either the 32bit or 64bit bundle on the [[Download and Installation]] page.
+Returning users:
 
-# Returning Users - Upgrading
+[Linux](http://fly.thruhere.net/~silence/download/versions/linux/)
+[Mac](http://fly.thruhere.net/~silence/download/versions/mac/)
+[Windows](http://fly.thruhere.net/~silence/download/versions/windows/)
 
-Go to the 
 
-Updated Executables
-Multiplayer
+# Multiplayer / Online Gaming
 
 You only have to open or forward port 2300 UDP.
 
-For more information see the Networking FAQ.
+See the [[Networking FAQ]].
