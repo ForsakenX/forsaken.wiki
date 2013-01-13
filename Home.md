@@ -18,7 +18,7 @@ Forsaken is generally described as a 6DoF (Degrees of Freedom) first person shoo
 
 ## Development
 
-It is now actively maintained mainly by the player community and few others contributors over time.
+It is now actively maintained mainly by the community (Forsaken and Descent players) and few others contributors over time.
 
 The code base is a fork of the final patch release with various bug fixes and new features.
 
