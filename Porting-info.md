@@ -14,6 +14,9 @@ It is now actively maintained by the active player [community](https://github.co
 
 The code base is a fork of the final patch release with various hidden features exposed, bug fixes, additions and reversals of unpopular changes that appeared in the patch (speed reduction and weapon strength changes).
 
+We acquired the source code August 22nd 2007.
+
+
 
 # Technologies
 
