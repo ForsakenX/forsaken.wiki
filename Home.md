@@ -31,6 +31,35 @@ See the [[Development]] and [[Porting Info]] sections for detailed information o
 
 
 
+
+## Related Projects
+
+[Methods](https://github.com/chino) hosts two prototype engines:
+* [ProjectX Ruby](https://github.com/chino/pxr)
+* [ProjectX WebGL](https://github.com/chino/pxwgl-net) 
+
+Lion also built [6dof](http://fly.thruhere.net/~lion/6dof/main/doc/README.html):
+* [images](http://fly.thruhere.net/~lion/images/6dof/)
+* [download](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
+* videos: [1](http://fly.thruhere.net/~lion/videos) [2](https://www.youtube.com/watch?feature=player_embedded&v=BkTBOKXZAJc).
+* forum posts:
+[1](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
+[2](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1952)
+[3](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1956)
+[4](http://www.odf-online.org/forum/viewtopic.php?f=13&t=81).
+
+There is also a prototype using [Blender](http://blender.org) game engine:
+* [[Level Editor and Modeling Tools]]
+
+
+
+## Credits
+
+List of contributors to ForsakenX: [[Credits]]
+
+
+
+
 ## External Links
 
 You can find more information at the following links:
@@ -54,33 +83,3 @@ You can find more information at the following links:
 [Method's Web Gallery @ Picassa](https://picasaweb.google.com/108295825517655541338/Forsaken6dof)
 
 [Old Forsaken Planet Site](http://fly.thruhere.net/fsplanet)
-
-
-
-## Related Projects
-
-[Methods](https://github.com/chino) hosts two prototype engines:
-* [ProjectX Ruby](https://github.com/chino/pxr)
-* [ProjectX WebGL](https://github.com/chino/pxwgl-net) 
-
-Lion also built [6dof](http://fly.thruhere.net/~lion/6dof/main/doc/README.html):
-* [images](http://fly.thruhere.net/~lion/images/6dof/)
-* [download](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
-* videos: [1](http://fly.thruhere.net/~lion/videos) [2](https://www.youtube.com/watch?feature=player_embedded&v=BkTBOKXZAJc).
-* forum posts:
-[1](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
-[2](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1952)
-[3](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1956)
-[4](http://www.odf-online.org/forum/viewtopic.php?f=13&t=81).
-
-There is also a prototype using [Blender](http://blender.org) game engine:
-* [[Level Editor and Modeling Tools]]
-
-
-
-
-
-
-## Credits
-
-List of contributors to ForsakenX: [[Credits]]
