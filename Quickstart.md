@@ -39,5 +39,5 @@ You only have to open or forward port 2300 UDP.
 
 Go to "Death Match" -> "Join Game" and select a game in the list.
 
-If there is no game join the [[Chat]] and get one started!
+If there is are no games join the [[Chat]] and get one started!
 
