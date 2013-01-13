@@ -6,7 +6,7 @@ For issues, trouble shooting, and common questions see the [[FAQ]].
 
 See [[Download and Installation]].
 
-## New users
+New users:
 
 [Linux and Windows Users](http://fly.thruhere.net/~silence/download/projectx.zip)
 
@@ -14,7 +14,7 @@ See [[Download and Installation]].
 
 [64bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip)
 
-## Returning users
+Returning users:
 
 [Linux](http://fly.thruhere.net/~silence/download/versions/linux/)
 
