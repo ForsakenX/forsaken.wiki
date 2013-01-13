@@ -71,6 +71,7 @@ Descent 3 was released after Forsaken and is probably the most similar since it 
 
 See: [[Descent Info]]
 
+Also see Related Projects on the [main page](https://github.com/ForsakenX/forsaken/wiki).
 
 
 
@@ -101,5 +102,4 @@ Forsaken Planet is a great resource: http://fly.thruhere.net/fsplanet
 ## Wasn't there a Forsaken book?
 
 http://www.amazon.com/Forsaken-Official-Strategy-Guide/dp/1578409950
-
 
