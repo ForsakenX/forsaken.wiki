@@ -7,16 +7,18 @@ Join the [[Chat]] to talk to us..
 
 
 
-## Info
+## Game Play
 
 Forsaken is generally described as a 6DoF (Degrees of Freedom) first person shooter.  Meaning players can move in any direction and rotate along any axis, without being affected by gravity.  Only a few games of this type have ever been created, namely Forsaken and the Descent series.
 
 [Forsaken Planet](http://fly.thruhere.net/fsplanet) is still a great resource on game play information.  It covers single/multiplayer modes, weapons, and some basic tactics.
 
 
+
+
 ## Development
 
-It is now actively maintained by the player community.
+It is now actively maintained mainly by the player community and few others contributors over time.
 
 The code base is a fork of the final patch release with various bug fixes and new features.
 
@@ -24,7 +26,9 @@ It has been fully ported to run on cross platform technologies and currently off
 
 We are also working to replace the original data pack with new textures, sounds and other assets.
 
-See the [[Development]] section for detailed information on the Forsaken engine.
+See the [[Development]] and [[Porting Info]] sections for detailed information on the Forsaken engine.
+
+
 
 
 ## External Links
@@ -73,9 +77,6 @@ There is also a prototype using [Blender](http://blender.org) game engine:
 * [[Level Editor and Modeling Tools]]
 
 
-## History / Porting Info
-
-Information on the [[Porting Info]] page.
 
 
 
