@@ -55,10 +55,8 @@ Lion also built [6dof](http://fly.thruhere.net/~lion/6dof/main/doc/README.html):
 [3](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1956)
 [4](http://www.odf-online.org/forum/viewtopic.php?f=13&t=81).
 
-There is also some support for [blender.org](http://blender.org) which could be the start of a Forsaken modeler / level editor:
-* [video](https://www.youtube.com/watch?feature=player_embedded&v=dOu4ZFZAJq4)
-* [import script](https://github.com/ForsakenX/forsaken-utils/tree/master/blender)
-
+There is also a prototype using [Blender](http://blender.org) game engine:
+* [[Level Editor and Modeling Tools]]
 
 
 ## History / Porting Info
