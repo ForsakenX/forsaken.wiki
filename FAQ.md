@@ -64,7 +64,7 @@ Forsaken is generally considered a [six degrees of freedom](https://en.wikipedia
 
 
 
-## What games are similar to forsaken ?
+## Is Forsaken a space sim ?
 
 Forsaken is not really considered a space sim because:
 
