@@ -30,6 +30,7 @@ See the [[Development]] and [[Porting Info]] sections for detailed information o
 
 This page contains a [dated list of images](http://picasaweb.google.com/mr.danielaquino/Forsaken6dof) taken during various development phases.
 
+See the [Milestones](https://github.com/ForsakenX/forsaken/issues/milestones) for current development efforts.
 
 
 
