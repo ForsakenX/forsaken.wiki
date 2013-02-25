@@ -36,7 +36,7 @@ See the [Milestones](https://github.com/ForsakenX/forsaken/issues/milestones) fo
 
 ## Related Projects
 
-These are new prototype engines and tools being build by the developers.
+These are new prototype engines and tools being built by the developers.
 
 [Methods](https://github.com/chino) hosts two prototype engines:
 * [ProjectX Ruby](https://github.com/chino/pxr)
