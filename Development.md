@@ -24,7 +24,7 @@ Information on the Forsaken engine.
 
 [[Physics]]
 
-## GitHub
+## Git(Hub)
 
 Some (potentially?) helpful links on using git/github.
 
@@ -39,3 +39,19 @@ https://github.com/blog/831-issues-2-0-the-next-generation
 Seems like a rather straight forward and common sense approach to branching ?
 
 http://nvie.com/posts/a-successful-git-branching-model/
+
+### Concepts
+
+Great article that walks over core concepts of git visually.
+
+http://gitolite.com/gcs/
+
+### Book
+
+Great free book on git.
+
+http://git-scm.com/book
+
+### Git Documentation
+
+http://git-scm.com/documentation
