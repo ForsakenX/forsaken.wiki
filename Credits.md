@@ -8,13 +8,13 @@ If you've worked on something then just add your self or let someone know who ha
 ## List
 
 ```
-For spear heading everything needed for the project:
+For spear heading the project:
 
-	* ported networking to enet
+	* ported networking to custom p2p library on enet
 
 	* finished port of d3d9
 
-	* ported to opngl
+	* ported to opengl
 
 	* ported to sdl
 
@@ -30,7 +30,7 @@ For spear heading everything needed for the project:
 
 	* web sites
 
-	* fsknbot
+	* irc bots
 
 	* chat room
 
@@ -44,7 +44,7 @@ For spear heading everything needed for the project:
 
 		Dan Aquino aka methods
 
-For excellant insight into general programming and invaluable techniques:
+For excellent insight into general programming and invaluable techniques:
 
 	not withstanding
 
