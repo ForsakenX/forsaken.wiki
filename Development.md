@@ -24,6 +24,12 @@ Information on the Forsaken engine.
 
 [[Physics]]
 
+## GIt Submodules
+
+We use sub modules so you'll want to read this link:
+
+http://git-scm.com/book/en/Git-Tools-Submodules#Issues-with-Submodules
+
 ## Git(Hub)
 
 Some (potentially?) helpful links on using git/github.
