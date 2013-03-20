@@ -20,8 +20,8 @@ The only "official" Forsaken repository is https://github.com/ForsakenX/forsaken
 
 # Versioning
 
-Forsaken follows a simple versioning scheme: <major-ver>.<network-ver>.<others>:
-* Anything that will break network compatibility will require a <network-ver> bump and we generally try to avoid that as much as possible.
+Forsaken follows a simple versioning scheme: major-ver.network-ver.others:
+* Anything that will break network compatibility will require a network-ver bump and we generally try to avoid that as much as possible.
 * Same goes for any major change that would basically make the game not function the same for all players and/or cause us to bump the version.
 * We will make separate branches for that so we don't drive players crazy with version nightmares...
 
