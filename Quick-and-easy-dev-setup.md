@@ -1,5 +1,6 @@
 This tiny walk through will get you boot strapped quickly but it's
-no substitute for the [[Compiling]] and [[Development]] sections!
+no substitute for the [[Compiling]], [[Development]] and don't forget
+the [[Contributing]] sections!
 
 # Pick a place to put it
 
