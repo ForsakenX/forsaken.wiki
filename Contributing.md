@@ -1,5 +1,8 @@
 Information on contributing to Forsaken.
 
+Note this page was shamelessly based off of https://github.com/joyent/node/wiki/Contributing :]
+
+
 # Getting your code into Forsaken
 
 The only "official" Forsaken repository is https://github.com/ForsakenX/forsaken.
