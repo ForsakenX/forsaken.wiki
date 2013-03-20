@@ -7,30 +7,6 @@ quickly and easily you can follow this link:
 
 [[quick-and-easy-dev-setup]]
 
-## Forsaken
-
-[[Compiling]]
-
-[[Command Line]]
-
-[[Debugging]]
-
-[[Rendering]]
-
-[[Networking]]
-
-[[Preprocessor]]
-
-[[File Formats]]
-
-[[Sound]]
-
-[[Inputs]]
-
-[[Pickups]]
-
-[[Physics]]
-
 ## Git(Hub)
 
 Some (potentially?) helpful links on using git/github.
@@ -56,3 +32,27 @@ http://git-scm.com/book
 ### Git Documentation
 
 http://git-scm.com/documentation
+
+## Sub Sections
+
+[[Compiling]]
+
+[[Command Line]]
+
+[[Debugging]]
+
+[[Rendering]]
+
+[[Networking]]
+
+[[Preprocessor]]
+
+[[File Formats]]
+
+[[Sound]]
+
+[[Inputs]]
+
+[[Pickups]]
+
+[[Physics]]
