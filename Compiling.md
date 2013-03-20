@@ -1,3 +1,10 @@
+## Quick and Easy Dev Setup
+
+You should read the rest of this page (particularly [[Compiling]])
+but to get started quickly and easily you can follow this link:
+
+[[quick-and-easy-dev-setup]]
+
 ## Makefile / Compiler Switches
 
 See the Makefile for more information.
