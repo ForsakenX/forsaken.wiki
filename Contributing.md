@@ -37,9 +37,22 @@ This is standard git practices here:
 * any additional lines should not exceed 80 columns.
 * should have the author field properly filled out with your full name and email address.
 
-This page also explains basically the same thing: http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project
+On top of that we'd like to follow a very general style:
 
-Read further below for information on formatting the first line nicely and/or referencing a ticket in the message..
+```txt
+rendering: always clear back buffer
+
+We need to clear the back buffer to fix the rendering artifacts that
+were showing up in the tunnel level.
+
+Fixes forsakenx/forsaken#4510.
+```
+
+This demonstrates three key things:
+
+* First line is prepended with area of functionality and followed by a short and descriptive message.
+* Followed by descriptive text explaining what caused the bug.
+* Ended by referencing the bug in question.
 
 
 
@@ -81,24 +94,7 @@ Quick note on committing and commit messages. First, make sure each commit conta
 
 Now that you have staged an appropriate number of changes for a single commit, don't screw it up by using a useless commit message. Such as: 'fixed a small bug'. To prevent yourself from creating these useless commit messages, get in the habit of not using the `-m` parameter with `git commit`.
 
-See the `Commit` section earlier.
-
-On top of that we like to follow a very general style:
-
-```txt
-rendering: always clear back buffer
-
-We need to clear the back buffer to fix the rendering artifacts that
-were showing up in the tunnel level.
-
-Fixes forsakenx/forsaken#4510.
-```
-
-This demonstrates three key things:
-
-* First line is prepended with area of functionality and followed by a short and descriptive message.
-* Followed by descriptive text explaining what caused the bug.
-* Ended by referencing the bug in question.
+See the `Commit` section earlier for properly formatting your message.
 
 GitHub automatically links to bugs in commit messages in the form of `<usr>/<repo>#<issue>` or `GH-<issue>`. Use it, please.
 
