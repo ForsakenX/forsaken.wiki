@@ -1,61 +1,53 @@
-h2. Getting your code into Node
+Information on contributing to Forsaken.
 
-The only "official" node repository is "https://github.com/joyent/node":https://github.com/joyent/node. For code, docs, tests, or anything else, joyent/node is the repository that reflects the official state of the Node.js project. That's where all patches have to end up if they are going to be in the release, website, or API docs. To submit a patch fork the repository and send a pull request via github to joyent/node.
+# Getting your code into Forsaken
 
-h2. Some participation guidelines
-* Discuss large changes on the mailing list before coding
-* Javascript code style should follow "Google's JavaScript style guide":http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml and be run through the linter.  `make jslint` to validate.
-* C++ code should follow "Google's C++ style guide":http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml and be run through cpplint with `make cpplint`.
-* Agree to "the contributor agreement":http://nodejs.org/cla.html
-* Node follows the even/odd version numbering for changes:
-** API changes, including new APIs will usually *not* go into even version numbers
-** Bug fixes and documentation changes *may* go into even versions
-** Most development happens on the "master" branch, which is always an odd version
-** Applicable changes to the current stable version will usually be backported from master
-* _A pull request on github is the easiest way to get code into node_ -- it allows the core developers to keep a track of the changes
+The only "official" Forsaken repository is https://github.com/ForsakenX/forsaken.
 
-h2. Testing
 
-Node uses an automated test suite run via "make test". To create a new test file, select an appropriate subdirectory of "test/" and create a file named "test-&lt;something>.js" - where the "&lt;something>" indicates what is being tested. See the other tests in those directories for examples of how to write tests. Generally this involves calling "assert.equal()" to check things match your expected outcome. Every new feature MUST have tests or it will not be accepted into the node core.
+# Some participation guidelines
 
-h2. Git commits/patches
-# the first line should be maximum 50 columns
-# the second line should be blank
-# any additional lines should not exceed 80 columns.
-# should have the author field properly filled out with your full
-name and email address.
+* Discuss large changes with others before coding.
+* The current coding style is a bit murky after years of passing around various developers (we will be formatting it using a tool soon) but the general idea is to try and be consistent.
+* Same goes for compiler warnings, we are working on cleaning it up since we moved from msvc to gcc but please don't introduce new ones...
+* Obviously test your code and don't try to introduce bugs..
+* Please use Safe Code while developing to help reduce crash worthy bugs and other common pitfalls (see the [[Compiling]] section).
+* Please enable .git/hooks/pre-commit as it help detect white space errors.
 
-To generate patch files:
 
-# clone the "git repository":https://github.com/joyent/node
-# make your change. Remember to update tests and docs as well as code!
-# commit your change
-# Use the <code>git format-patch</code> command to generate patch files.
+# Versioning
 
-For more detailed information on managing a git repo, please visit the [[Contributing for Dummies]] page.
+Forsaken follows a simple versioning scheme: <major-ver>.<network-ver>.<others>:
+* Anything that will break network compatibility will require a <network-ver> bump and we generally try to avoid that as much as possible.
+* Same goes for any major change that would basically make the game not function the same for all players and/or cause us to bump the version.
+* We will make separate branches for that so we don't drive players crazy with version nightmares...
 
-h2. A note about your patch
 
-These are some things to consider before thinking about patching node core:
 
-* Does the concept match the general goals of Node? Your patch needs to be aligned with Node's core goals - to provide a fast, lightweight framework for building networked applications. 
-* Is your patch backwards compatible? Breaking backwards compatibility is never done lightly.
-* Is your patch cross platform? Will it work on Windows as well as Unix-like OS's?
-* Could your patch be a module? Node intends to keep the core as lightweight as possible. Consider creating a module and uploading to npm instead.  See <a href="https://github.com/joyent/node/wiki/node-core-vs-userland">node-core vs. userland</a>.
-* Is the feature broadly useful? There's no point adding features to Node that only you or a few people will use.
-* Have you tested it? See the note about tests above.
-* Have you documented it? Documentation is in the "docs" directory.
-* Will this patch create more work for the Node developers? In short, is it adding to complexity?
+# Commits
 
-The simplest way to contribute to Node.js is by using GitHub's pull request system. This guide will walk you through from creating a fork to having your first pull request accepted.
+This is standard git practices here:
+
+* the first line should be maximum 50 columns
+* the second line should be blank
+* any additional lines should not exceed 80 columns.
+* should have the author field properly filled out with your full name and email address.
+
+
+
+# Pull Requests
+
+The simplest way to contribute is by using GitHub's pull request system. This guide will walk you through from creating a fork to having your first pull request accepted.
 
 ## First steps
 
-Go to the repository page and hit that big **Fork** button in the top right. This will create your very own personal copy of the repository to which you can commit. Now `clone` the repository to your machine:
+Go to the repository page and hit that big **Fork** button in the top right. This will create your very own personal copy of the repository to which you can commit.
+
+You can now easily clone this repo now as you normally would. If you already have a clone of the official repository we can use that too:
 
 ```bash
-git clone git@github.com:seriousu/node.git
-cd node
+git remote rename origin upstream
+git remote -v add origin git@github.com:[your-user-name]/forsaken.git
 ```
 
 To receive the latest changes we need to let the repository know where the `upstream` repository lives. _Pull requests that don't stay up-to-date don't get pulled_.
