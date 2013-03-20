@@ -10,15 +10,15 @@ cd ~
 # Clone Forsaken
 
 ```shell
-git clone git@github.com:ForsakenX/forsaken.git
+git clone https://github.com/ForsakenX/forsaken.git
 ```
 
 # Use it as your game folder too
 
 ```shell
 cd forsaken
-git clone git@github.com:ForsakenX/forsaken-data.git data
-git clone git@github.com:ForsakenX/forsaken-libs.git libs
+git clone https://github.com/ForsakenX/forsaken-data.git data
+git clone https://github.com/ForsakenX/forsaken-libs.git libs
 mkdir -f savegame logs configs pilots
 ```
 
