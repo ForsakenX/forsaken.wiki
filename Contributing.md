@@ -37,7 +37,7 @@ This is standard git practices here:
 * any additional lines should not exceed 80 characters.
 * should have the author field properly filled out with your full name and email address.
 
-On top of that we'd like to follow a very general style:
+On top of that we'd like to follow a very common style:
 
 ```txt
 rendering: always clear back buffer
