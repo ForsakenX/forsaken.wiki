@@ -9,7 +9,7 @@ quickly and easily you can follow this link:
 
 ## Sub Sections
 
-[[Git]]
+[[Git(Hub)]]
 
 [[Compiling]]
 
