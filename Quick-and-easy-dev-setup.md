@@ -1,3 +1,6 @@
+This tiny walk through will get you boot strapped quickly but it's
+no substitute for the [[Compiling]] and [[Development]] sections!
+
 # Pick a place to put it
 
 ```shell
