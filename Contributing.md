@@ -16,6 +16,7 @@ The only "official" Forsaken repository is https://github.com/ForsakenX/forsaken
 * Obviously test your code and don't try to introduce bugs..
 * Please use Safe Code while developing to help reduce crash worthy bugs and other common pitfalls (see the [[Compiling]] section).
 * Please enable .git/hooks/pre-commit as it help detect white space errors.
+* This is great read in general: http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project
 
 
 # Versioning
@@ -32,8 +33,11 @@ This is standard git practices here:
 
 * the first line should be maximum 50 columns
 * the second line should be blank
+* in fact always use an extra blank line between paragraphs
 * any additional lines should not exceed 80 columns.
 * should have the author field properly filled out with your full name and email address.
+
+This page also explains basically the same thing: http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project
 
 Read further below for information on formatting the first line nicely and/or referencing a ticket in the message..
 
