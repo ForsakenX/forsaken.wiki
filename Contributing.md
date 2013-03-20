@@ -89,7 +89,7 @@ Now you're setup and anxious to start hacking away with some awesome ideas. **ST
 
 ```bash
 git checkout master
-git checkout -b my_awesome_idea
+git checkout -b my_awesome_idea -t master
 ```
 
 Now you can begin to make changes and commit them to your hearts content.
