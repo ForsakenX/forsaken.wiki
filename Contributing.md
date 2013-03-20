@@ -34,7 +34,7 @@ This is standard git practices here:
 * the first line should be maximum 50 characters
 * the second line should be blank
 * in fact always use an extra blank line between paragraphs
-* any additional lines should not exceed 80 columns.
+* any additional lines should not exceed 80 characters.
 * should have the author field properly filled out with your full name and email address.
 
 On top of that we'd like to follow a very general style:
