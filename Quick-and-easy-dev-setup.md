@@ -9,6 +9,11 @@ cd ~
 
 # Clone Forsaken
 
+An obvious note here is you most likely want to change this url
+to clone your own fork of Forsaken if you want to make changes
+and send us pull requests.  But you can always do that later
+while still having ability to commit locally..
+
 ```shell
 git clone https://github.com/ForsakenX/forsaken.git
 ```
