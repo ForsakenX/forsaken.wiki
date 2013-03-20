@@ -65,7 +65,13 @@ The simplest way to contribute is by using GitHub's pull request system. This gu
 
 Go to the repository page and hit that big **Fork** button in the top right. This will create your very own personal copy of the repository to which you can commit.
 
-You can now easily clone this repo now as you normally would. If you already have a clone of the official repository we can use that too:
+You can now easily clone this repo now as you normally would.
+
+```bash
+git remote -v add origin git@github.com:[your-user-name]/forsaken.git
+```
+
+If you already have a clone of the official repository we can change it up quickly:
 
 ```bash
 git remote rename origin upstream
