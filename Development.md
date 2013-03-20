@@ -34,12 +34,6 @@ How to use issues properly (at least how github wants you to use it).
 
 https://github.com/blog/831-issues-2-0-the-next-generation
 
-### Branching
-
-Seems like a rather straight forward and common sense approach to branching ?
-
-http://nvie.com/posts/a-successful-git-branching-model/
-
 ### Concepts
 
 Great article that walks over core concepts of git visually.
