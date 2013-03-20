@@ -10,7 +10,7 @@ The only "official" Forsaken repository is https://github.com/ForsakenX/forsaken
 
 # Some participation guidelines
 
-* Discuss large changes with others before coding.
+* Discuss large changes with others before coding (You should know how to find us by now [[Chat]]).
 * The current coding style is a bit murky after years of passing around various developers (we will be formatting it using a tool soon) but the general idea is to try and be consistent.
 * Same goes for compiler warnings, we are working on cleaning it up since we moved from msvc to gcc but please don't introduce new ones...
 * Obviously test your code and don't try to introduce bugs..
