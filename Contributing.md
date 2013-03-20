@@ -1,6 +1,6 @@
 Information on contributing to Forsaken.
 
-Note this page was shamelessly based off of https://github.com/joyent/node/wiki/Contributing :]
+Note this page was shamelessly based off of https://github.com/joyent/node/wiki/Contributing (thanks!) :]
 
 
 # Getting your code into Forsaken
