@@ -18,6 +18,8 @@ Great free book on git.
 
 http://git-scm.com/book
 
+http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project
+
 # Git Documentation
 
 http://git-scm.com/documentation
