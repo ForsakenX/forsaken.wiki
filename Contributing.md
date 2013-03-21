@@ -36,6 +36,7 @@ This is standard git practices here:
 * in fact always use an extra blank line between paragraphs
 * any additional lines should not exceed 80 characters.
 * should have the author field properly filled out with your full name and email address.
+* good idea to use imperative present tense in these messages. Instead of "I added tests for" or "Adding tests for," use "Add tests for." (http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project)
 
 On top of that we'd like to follow a very common style:
 
