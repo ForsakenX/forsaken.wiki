@@ -23,6 +23,9 @@ We also moved away from using the old CD in general since we've updated textures
 We may one day add ability to play music in game back through other means.
 
 
+## I have two joysticks and buttons get assigned to the first one instead of the second one?
+
+Only reported by one user so far: https://github.com/ForsakenX/forsaken/issues/275
 
 
 ## Why are my joystick button names are wrong ?
@@ -46,4 +49,3 @@ You may need to pass -aspect:x:y on the command line to stop stretching.
 ## My caps lock button doesn't work ?
 
 Set SDL_DISABLE_LOCK_KEYS=1 in your environment to make it act like a normal button.
-
