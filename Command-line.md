@@ -1,4 +1,4 @@
-Note: We know this format is really nasty but it was always like this and there is a ticket for someone to come back and use clean short/long form options, support property quoting, and make the code look much nicer too..
+Note: We know this format is really nasty but it was always like this and there is a ticket for someone to come back and use clean short/long form options, support quoting of argument, etc, and make the code look much nicer too..
 
 ```
 updated as of version 1.15.1815
