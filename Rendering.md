@@ -274,4 +274,4 @@ See render_* lights* and other files for more information.
 
 Here is a good comparison:
 
-https://gist.github.com/74b4204676c7ea4d56ac
+https://gist.github.com/chino/22b35b66dd2c83757b95
