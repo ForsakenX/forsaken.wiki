@@ -17,9 +17,9 @@ New users:
 
 Returning users:
 
-[Linux](http://fly.thruhere.net/~silence/download/versions/linux/)
+[Linux](http://fly.thruhere.net/~silence/download/versions/linux/)  Built/Tested on OSX 10.8.*
 
-[Mac](http://fly.thruhere.net/~silence/download/versions/mac/)
+[Mac](http://fly.thruhere.net/~silence/download/versions/mac/)  Built/Tested on OSX 10.8.*
 
 [Windows](http://fly.thruhere.net/~silence/download/versions/windows/)
 
