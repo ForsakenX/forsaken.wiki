@@ -53,6 +53,8 @@ Forsaken runs great through wine on osx so see the section below.
 
 We haven't tried to use wine bundler yet but may do so in the future.
 
+Also you can compile the game your self, see [[Compiling]].
+
 
 ## Wine
 
