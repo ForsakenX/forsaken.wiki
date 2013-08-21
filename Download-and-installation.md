@@ -6,6 +6,8 @@ If you have any issues see the [[faq]].
 
 Linux users may also want to read the [[Linux-faq]].
 
+If the builds below don't work out for you then you can also compile the game your self, see [[Compiling]].
+
 
 ## New Users (Linux and Windows)
 
