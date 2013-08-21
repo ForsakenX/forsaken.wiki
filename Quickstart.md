@@ -11,13 +11,13 @@ New users:
 
 [Linux and Windows Users](http://fly.thruhere.net/~silence/download/projectx.zip)
 
-[32bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX32.app.zip)
+[32bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX32.app.zip)  Built/Tested on OSX 10.8.*
 
-[64bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip)
+[64bit MacOSX bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip)  Built/Tested on OSX 10.8.*
 
 Returning users:
 
-[Linux](http://fly.thruhere.net/~silence/download/versions/linux/)  Built/Tested on OSX 10.8.*
+[Linux](http://fly.thruhere.net/~silence/download/versions/linux/)
 
 [Mac](http://fly.thruhere.net/~silence/download/versions/mac/)  Built/Tested on OSX 10.8.*
 
@@ -40,4 +40,3 @@ You only have to open or forward port 2300 UDP.
 Go to "Death Match" -> "Join Game" and select a game in the list.
 
 If there is are no games join the [[Chat]] and get one started!
-
