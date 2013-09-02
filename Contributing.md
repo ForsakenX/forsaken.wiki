@@ -62,6 +62,9 @@ This demonstrates three key things:
 
 The simplest way to contribute is by using GitHub's pull request system. This guide will walk you through from creating a fork to having your first pull request accepted.
 
+https://help.github.com/articles/using-pull-requests
+https://github.com/blog/712-pull-requests-2-0
+
 ## First steps
 
 Go to the repository page and hit that big **Fork** button in the top right. This will create your very own personal copy of the repository to which you can commit.
