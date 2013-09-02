@@ -17,7 +17,7 @@ The only "official" Forsaken repository is https://github.com/ForsakenX/forsaken
 * Please use Safe Code while developing to help reduce crash worthy bugs and other common pitfalls (see the [[Compiling]] section).
 * Please enable .git/hooks/pre-commit as it help detect white space errors.
 * This is great read in general: http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project
-
+* Please split up commits into single logical changes (and don't mix up white space changes with a commit): http://git-scm.com/book/en/Git-Tools-Rewriting-History#Splitting-a-Commit
 
 # Versioning
 
@@ -105,7 +105,7 @@ See the `Commit` section earlier for properly formatting your message.
 
 GitHub automatically links to bugs in commit messages in the form of `<usr>/<repo>#<issue>` or `GH-<issue>`. Use it, please.
 
-Use rebase and other git tools to clean up commit messages, reorder them, split, merge, etc..
+Use rebase and other git tools to clean up commit messages, reorder them, split, merge, etc..  http://git-scm.com/book/en/Git-Tools-Rewriting-History#Splitting-a-Commit
 
 When updating a pull request that you've already sent in it will require you to force push since the changes have already been pushed to github.
 
