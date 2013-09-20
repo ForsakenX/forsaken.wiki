@@ -1,26 +1,19 @@
-Note: We know this format is really nasty but it was always like this and there is a ticket for someone to come back and use clean short/long form options, support quoting of argument, etc, and make the code look much nicer too..
+`Updated as of version 1.15.1815`
+
+# Note
+
+We know this format is really nasty but it was always like this and there is a ticket for someone to come back and use clean short/long form options, support quoting of argument, etc, and make the code look much nicer too..
+
+# Tips
+
+* text case does not matter
+* options are space separated
+* most arguments are passed using colons, example:  `-mode:800:600`
+* when you see something like <name> that means you need to replace it including the < and > characters
+
+# General Options
 
 ```
-updated as of version 1.15.1815
-
-Notes:
-
-	* text case does not matter
-
-	* options are space separated
-
-	* most arguments are passed using colons
-
-		ex: -mode:800:600
-
-	* when you see something like <name>
-          that means you need to replace it
-          including the < and > characters
-
-------------------------------------------------------
-General Options
-------------------------------------------------------
-
 -pilot:<name>
 
 	Select the pilot you want to load.
@@ -50,9 +43,12 @@ General Options
 	This may also fix some physics bugs that appear
 	from running the game at high fps.
 
-------------------------------------------------------
-Networking Options
-------------------------------------------------------
+```
+
+# Networking Options
+
+
+```
 
 -pps:<number>
 
@@ -74,9 +70,12 @@ Networking Options
 
 		Specify the ip address to join.
 
-------------------------------------------------------
-Rendering Options
-------------------------------------------------------
+```
+
+# Rendering Options
+
+
+```
 
 -ForceAccel
 
@@ -127,25 +126,31 @@ Rendering Options
 
 	Sets wire rendering mode for mxv's
 
-------------------------------------------------------
-Sound Options
-------------------------------------------------------
+```
+
+# Sound Options
+
+```
 
 -noSfx
 
 	Turn off sound.
 
-------------------------------------------------------
-Input Options
-------------------------------------------------------
+```
+
+# Input Options
+
+```
 
 -setupSpaceOrb
 
 	Allow configuration of space orb.
 
-------------------------------------------------------
-Debugging Options
-------------------------------------------------------
+```
+
+# Debugging Options
+
+```
 
 -debug -log
 
@@ -156,9 +161,11 @@ Debugging Options
 	attach to the process then you can simply use
 	-debug. (ex: visual studios debugger)
 
-------------------------------------------------------
-Other Options
-------------------------------------------------------
+```
+
+# Pointing to a game folder
+
+```
 
 -chdir <path>
 
