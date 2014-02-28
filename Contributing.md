@@ -40,7 +40,7 @@ This is standard git practices here:
 
 On top of that we'd like to follow a very common style:
 
-```txt
+```
 rendering: always clear back buffer
 
 We need to clear the back buffer to fix the rendering artifacts that
