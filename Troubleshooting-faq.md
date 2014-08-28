@@ -13,16 +13,6 @@ FAQ's are broken up into the following sections:
 Bugs and Feature Requests are in the [issue tracker](https://github.com/ForsakenX/forsaken/issues).
 
 
-
-## How do I play music in the game ?
-
-This was removed a long time ago because it used a Microsoft specific cd api which would not work for other systems.
-
-We also moved away from using the old CD in general since we've updated textures, folder layouts, and various other things.
-
-We may one day add ability to play music in game back through other means.
-
-
 ## I have two joysticks and buttons get assigned to the first one instead of the second one?
 
 Only reported by one user so far: https://github.com/ForsakenX/forsaken/issues/275
