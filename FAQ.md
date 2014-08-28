@@ -110,3 +110,14 @@ Forsaken Planet is a great resource: http://fly.thruhere.net/fsplanet
 ## Wasn't there a Forsaken book?
 
 http://www.amazon.com/Forsaken-Official-Strategy-Guide/dp/1578409950
+
+
+
+
+## How do I play music in the game ?
+
+This was removed a long time ago because it used a Microsoft specific cd api which would not work for other systems.
+
+We also moved away from using the old CD in general since we've updated textures, folder layouts, and various other things.
+
+We may one day add ability to play music in game back through other means.
