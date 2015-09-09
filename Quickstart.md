@@ -3,7 +3,7 @@ For issues, trouble shooting, and common questions see the [[FAQ]].
 This is synopsis of:
 
 * [[Download and Installation]]
-* [[Networking FAQ]]
+* [[Networking FAQ]]  (explains how to forward/open ports so you can host games)
 
 # Installation
 
@@ -35,7 +35,7 @@ Go to "Setup Biker" -> "Select Bike" and run through the menus.
 
 # Multiplayer / Online Gaming
 
-You only have to open or forward port 2300 UDP.
+You only have to open or forward port 2300 UDP.  Again see the [[Networking FAQ]].
 
 Go to "Death Match" -> "Join Game" and select a game in the list.
 
