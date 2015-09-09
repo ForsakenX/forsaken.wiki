@@ -3,7 +3,7 @@ For issues, trouble shooting, and common questions see the [[FAQ]].
 This is synopsis of:
 
 * [[Download and Installation]]
-* [[Networking FAQ]]  (explains how to forward/open ports so you can host games)
+* [[Networking FAQ]]  (*you must forward / open udp port 2300 so you can host games*)
 
 # Installation
 
