@@ -35,7 +35,7 @@ Go to "Setup Biker" -> "Select Bike" and run through the menus.
 
 # Multiplayer / Online Gaming
 
-You only have to open or forward port 2300 UDP.  Again see the [[Networking FAQ]].
+You only have to open or forward port 2300 UDP (See the [[Networking FAQ]]).
 
 Go to "Death Match" -> "Join Game" and select a game in the list.
 
