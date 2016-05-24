@@ -62,21 +62,6 @@ https://www.oboom.com/7PBCCMZ9/projectx.zip
 https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
 
 
-## Upgrading
-
-### Executable
-
-Data files aren't updated frequently so you usually only need to download a new executable.
-
-Just download the new one from the following url and place it next to the old one (in the projectx/forsaken folder).
-
-http://fly.thruhere.net/~silence/download/versions
-
-### Data Files
-
-In the event that the data files are updated then normally a zip including the new/changed files will be provided that you can simply extract over the old folder.
-
-You may want to simply re-download the main zip from the "New Users" section.  You'll have to copy over config/* and pilots/* to the new folder.
 
 ## Mac OSX (beta)
 
