@@ -46,7 +46,7 @@ You may want to simply re-download the main zip from the "New Users" section.  Y
 
 Download, unzip, and run the bundle:
 
-[32 bit bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX32.app.zip) Built/Tested on OSX 10.8.*
+[32 bit bundle](https://www.dropbox.com/s/bl7dbkxphmvqohl/PX32.app.zip?dl=0) Built/Tested on OSX 10.8.*
 
 [64 bit bundle](https://www.dropbox.com/s/3itelk1wwmj4nas/PX64.app.zip?dl=0) Built/Tested on OSX 10.8.*
 
