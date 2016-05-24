@@ -17,49 +17,7 @@ If the builds below don't work out for you then you can also compile the game yo
 
 `SHA256 checksum: 10a0bdd06097862787792256c98d53d7f3f4c98d01fa80dba606b6e747bef77c`
 
-Use ONE of the following links (note that some will have ads/popups/captchas and transfer limits):
-
-https://mega.nz/#!80cTQZqQ!uur3T7RNEq5KJb02NLF0q3oYQ1xhjy86ZqqeS0kmBUk
-
-http://www46.zippyshare.com/v/XMtKGXZg/file.html
-
-http://uptobox.com/qfrzuqwsz0yu
-
-http://hugefiles.net/hwqv3c6ba1gt
-
-https://1fichier.com/?pej6pvk8fw
-
-https://www.filefactory.com/file/54d4yzghz3kf/projectx.zip
-
-http://rapidgator.net/file/250b5ba227e7d2dc8c077e7379073e35/projectx.zip.html
-
-http://nitroflare.com/view/CAB5146BBAB18D8/projectx.zip
-
-http://uploaded.net/file/18xeiiug
-
-https://openload.co/f/LfXVgtkyOLA/projectx.zip
-
-http://www.4shared.com/zip/DR2eFqHLba/projectx.html
-
-http://www.solidfiles.com/v/LqNdRzxWmKQnD
-
-http://www.share-online.biz/dl/JDYN4P7O3BD
-
-https://userscloud.com/eqqhc9dlizmn
-
-http://turbobit.net/n1l7q2pc6woy/projectx.zip.html
-
-http://clicknupload.link/prjxpupn9k6y
-
-https://filecloud.io/ryaknq134
-
-http://uplea.com/dl/989A0CAC6D899A1
-
-https://www.bigfile.to/file/RUSbMbp6ZvjD/projectx.zip
-
-https://www.oboom.com/7PBCCMZ9/projectx.zip
-
-https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
+https://www.dropbox.com/sh/4mtu6t5piaquu23/AAC_MIuw2VXcKedR8_GBpwBDa
 
 
 
@@ -69,9 +27,9 @@ https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
 
 Download, unzip, and run the bundle:
 
-[32 bit bundle](https://www.dropbox.com/s/bl7dbkxphmvqohl/PX32.app.zip?dl=0) Built/Tested on OSX 10.8.*
+[32 bit bundle](https://www.dropbox.com/s/bl7dbkxphmvqohl/PX32.app.zip) Built/Tested on OSX 10.8.*
 
-[64 bit bundle](https://www.dropbox.com/s/3itelk1wwmj4nas/PX64.app.zip?dl=0) Built/Tested on OSX 10.8.*
+[64 bit bundle](https://www.dropbox.com/s/3itelk1wwmj4nas/PX64.app.zip) Built/Tested on OSX 10.8.*
 
 
 ### If all else fails
