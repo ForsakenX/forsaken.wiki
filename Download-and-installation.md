@@ -11,7 +11,13 @@ If the builds below don't work out for you then you can also compile the game yo
 
 ## New Users (Linux and Windows)
 
-projectx.zip [143.7 MB]. Use ONE of the following links:
+projectx.zip [143.7 MB]
+
+MD5 checksum: 11d00ce3c44bf4103b64aaa4381f4487
+
+SHA256 checksum:10a0bdd06097862787792256c98d53d7f3f4c98d01fa80dba606b6e747bef77c
+
+Use ONE of the following links:
 
 https://mega.nz/#!80cTQZqQ!uur3T7RNEq5KJb02NLF0q3oYQ1xhjy86ZqqeS0kmBUk
 
@@ -29,9 +35,6 @@ https://openload.co/f/LfXVgtkyOLA/projectx.zip
 
 https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
 
-MD5 checksum: 11d00ce3c44bf4103b64aaa4381f4487
-
-SHA256 checksum:10a0bdd06097862787792256c98d53d7f3f4c98d01fa80dba606b6e747bef77c
 
 ## Upgrading
 
