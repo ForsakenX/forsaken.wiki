@@ -55,6 +55,8 @@ https://filecloud.io/ryaknq134
 
 http://uplea.com/dl/989A0CAC6D899A1
 
+https://www.bigfile.to/file/RUSbMbp6ZvjD/projectx.zip
+
 https://www.oboom.com/7PBCCMZ9/projectx.zip
 
 https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
