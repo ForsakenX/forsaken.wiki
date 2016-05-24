@@ -20,6 +20,8 @@ http://uptobox.com/qfrzuqwsz0yu
 
 http://hugefiles.net/hwqv3c6ba1gt
 
+https://1fichier.com/?pej6pvk8fw
+
 https://www.filefactory.com/file/54d4yzghz3kf/projectx.zip
 
 https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
