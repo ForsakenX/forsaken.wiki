@@ -10,7 +10,7 @@ If the builds below don't work out for you then you can also compile the game yo
 
 
 ## New Users (Linux and Windows)
-Use ONE of the following links (projectx.zip):
+Use ONE of the following links (projectx.zip [143.7 MB]):
 
 https://mega.nz/#!80cTQZqQ!uur3T7RNEq5KJb02NLF0q3oYQ1xhjy86ZqqeS0kmBUk
 
