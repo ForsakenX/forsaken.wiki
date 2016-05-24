@@ -48,15 +48,8 @@ Download, unzip, and run the bundle:
 
 [32 bit bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX32.app.zip) Built/Tested on OSX 10.8.*
 
-[64 bit bundle](http://fly.thruhere.net/~silence/download/versions/mac/PX64.app.zip) Built/Tested on OSX 10.8.*
+[64 bit bundle](https://www.dropbox.com/s/3itelk1wwmj4nas/PX64.app.zip?dl=0) Built/Tested on OSX 10.8.*
 
-### If that doesn't work then try the old way:
-
-On the following page: http://fly.thruhere.net/~silence/download/versions/mac/ 
-
-Unzip the lib (32bit) or lib64 (64bit) folders to root path /
-
-Place the osx executable into the main folder (from the "New Users" section above)
 
 ### If all else fails
 
