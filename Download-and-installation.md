@@ -17,7 +17,7 @@ If the builds below don't work out for you then you can also compile the game yo
 
 `SHA256 checksum: 10a0bdd06097862787792256c98d53d7f3f4c98d01fa80dba606b6e747bef77c`
 
-Use ONE of the following links:
+Use ONE of the following links (note that some will have ads/popups/captchas and transfer limits):
 
 https://mega.nz/#!80cTQZqQ!uur3T7RNEq5KJb02NLF0q3oYQ1xhjy86ZqqeS0kmBUk
 
@@ -38,6 +38,24 @@ http://nitroflare.com/view/CAB5146BBAB18D8/projectx.zip
 http://uploaded.net/file/18xeiiug
 
 https://openload.co/f/LfXVgtkyOLA/projectx.zip
+
+http://www.4shared.com/zip/DR2eFqHLba/projectx.html
+
+http://www.solidfiles.com/v/LqNdRzxWmKQnD
+
+http://www.share-online.biz/dl/JDYN4P7O3BD
+
+https://userscloud.com/eqqhc9dlizmn
+
+http://turbobit.net/n1l7q2pc6woy/projectx.zip.html
+
+http://clicknupload.link/prjxpupn9k6y
+
+https://filecloud.io/ryaknq134
+
+http://uplea.com/dl/989A0CAC6D899A1
+
+https://www.oboom.com/7PBCCMZ9/projectx.zip
 
 https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
 
