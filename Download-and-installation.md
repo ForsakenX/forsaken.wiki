@@ -35,6 +35,8 @@ http://rapidgator.net/file/250b5ba227e7d2dc8c077e7379073e35/projectx.zip.html
 
 http://nitroflare.com/view/CAB5146BBAB18D8/projectx.zip
 
+http://uploaded.net/file/18xeiiug
+
 https://openload.co/f/LfXVgtkyOLA/projectx.zip
 
 https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip?dl=0
