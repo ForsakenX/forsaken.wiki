@@ -17,8 +17,6 @@ If the builds below don't work out for you then you can also compile the game yo
 
 `SHA256 checksum: 10a0bdd06097862787792256c98d53d7f3f4c98d01fa80dba606b6e747bef77c`
 
-[Download mirrors](https://www.dropbox.com/s/48z11qhmy4byg69/mirrors.txt)
-
 
 
 ## Mac OSX (beta)
