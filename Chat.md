@@ -6,6 +6,8 @@ We've created a Slack group which is a bit more persistent so people can get bac
  
 For an invite to our Slack group email fskn.methods@gmail.com
 
+http://forsaken-game.slack.com
+
 
 # IRC
 
