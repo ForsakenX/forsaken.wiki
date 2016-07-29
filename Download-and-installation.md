@@ -11,7 +11,7 @@ If the builds below don't work out for you then you can also compile the game yo
 
 ## New Users (Linux and Windows)
 
-[Projectx.zip](http://bit.ly/2ahwcgE) [143.7 MB]
+[Projectx.zip](https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip) [143.7 MB]
 
 `MD5 checksum: 11d00ce3c44bf4103b64aaa4381f4487`
 
@@ -25,9 +25,9 @@ If the builds below don't work out for you then you can also compile the game yo
 
 Download, unzip, and run the bundle:
 
-[32 bit bundle](http://bit.ly/29UEnQI) Built/Tested on OSX 10.8.*
+[32 bit bundle](https://www.dropbox.com/s/bl7dbkxphmvqohl/PX32.app.zip) Built/Tested on OSX 10.8.*
 
-[64 bit bundle](http://bit.ly/2a9Jppf) Built/Tested on OSX 10.8.*
+[64 bit bundle](https://www.dropbox.com/s/3itelk1wwmj4nas/PX64.app.zip) Built/Tested on OSX 10.8.*
 
 
 ### If all else fails
