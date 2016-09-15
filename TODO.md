@@ -29,6 +29,10 @@
     - ps4 / xbox
       - http://code.google.com/p/libsdl360x/
     - android
+- PhysFS?
+- CI
+  - Static Analysis?
+
 
 
 
@@ -58,6 +62,8 @@
 
 - make the wiki nicer?
   - TOC: https://github.com/hybridgroup/GitHub-Wikifier
+- google analytics?
+  - http://githalytics.com/
 
 
 
@@ -69,7 +75,17 @@
 - Option to switch between rag doll (Tom Cruise) flying out of ship vs Guts on ship death
   - votes = silence
 - Better explosions and other textures?
-
+- Lighting
+  - Per Pixel Lighting?
+  - Deferred lighting https://github.com/ForsakenX/forsaken/issues/237
+  - Shared Based? https://github.com/ForsakenX/forsaken/issues/64
+- Try https://www.opengl.org/registry/specs/EXT/glx_swap_control_tear.txt
+- Cube2 supposedly has osx bug fixes in it?
+- Shared Memory? https://www.opengl.org/registry/specs/INTEL/map_texture.txt
+- Shaders
+  - Tessellation shader?
+- Make CTF flags wave?
+- Bump Mapping?
 
 
 # Networking
@@ -84,6 +100,8 @@
     - http://samy.pl/pwnat
 
 
+
+
 # Presentation
 
 - New forsaken intro video
@@ -96,3 +114,33 @@
 - New types of mouse sensitivity profiles?
   - exponential curve for slow/fast controls?
     - This way you could move slower for mouse control and then move faster to do a full 360 etc..
+
+
+
+# Community
+
+- Track active irc users and hosted games to show stats on server?
+- Our own wikipedia page?
+
+
+# GamePlay Ideas
+
+- flash grenade that can hurt on impact but mainly makes anyone looking at it blind?
+- Would be nice if titan was smart enough not to back fire on your self...
+
+
+
+# Level Ideas
+
+- Empty level with fog?
+
+
+# Level Tools
+
+- Write a bsp generator?
+
+
+# UI
+
+- Weapon stats on how many kills you got with each weapon?
+
