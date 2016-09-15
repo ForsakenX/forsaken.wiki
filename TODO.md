@@ -188,7 +188,8 @@ astyle --style=allman --indent=force-tab --indent-classes --indent-switches --in
 - Forces extra players into watch mode instead of not letting them in?
 - Option to make your own bullets/mines hurt you?
 - Unlock enemy/boss weapons for use in multiplayer?
-```      spider mine
+```
+      spider mine
       fireball
       depth charge
       tentacles
