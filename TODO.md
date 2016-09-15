@@ -2,6 +2,7 @@
 
 - Ability to reload textures from disk using hot key (for Dactil)
 - Cleanup command line options. #98
+  - Ability to specify level name on the command line. #136
 - Crash detection and submission system #104
   - breakpad again?
 - Clean up forsaken source #105
@@ -64,14 +65,25 @@ astyle --style=allman --indent=force-tab --indent-classes --indent-switches --in
 
 # Cleanup Engine
 
+- Rewrite stats.c in lua ? #113
 - Move hard coded info about characters/bosses/levels/missions into files?
 - remove proprietary trademarks #222
+- Get rid of battle files and just enumerate level directory for list ? #138
+- Delete all scrolling-messages support ? #124
+  - Seems to have been used for credits at end of game. But was never finished. And we probably don't care for it at this point.
+- Clean out old un-used menu's #122
+  - MENU_Start is some old menu system that was replaced follow the path adn delete it all
 
 
 
 # Platforms
 
-- Emscripten
+- Compile Forsaken to js using emscripten ? #110
+  - Here is a cube2 demo: http://mozakai.blogspot.com/2012/07/bananabread-or-any-compiled-codebase.html
+  - https://github.com/kripken/emscripten
+  - http://mozakai.blogspot.com/2012/05/emscripten-opengl-webgl-conversion.html
+  - https://dvcs.w3.org/hg/audio/raw-file/tip/webaudio/specification.html
+  - Emscripten Forsaken w/ Web Based IDE ? #116
 - Chrome Native API??
 - Finish Pandora Port
 - Crystal :] ?
@@ -101,6 +113,14 @@ astyle --style=allman --indent=force-tab --indent-classes --indent-switches --in
   - TOC: https://github.com/hybridgroup/GitHub-Wikifier
 - google analytics?
   - http://githalytics.com/
+- Add sections to wiki for using IDE's ? #115
+
+
+
+
+# Installer
+
+- Auto updating Forsaken installation. #114
 
 
 
@@ -141,6 +161,14 @@ astyle --style=allman --indent=force-tab --indent-classes --indent-switches --in
 
 # Networking
 
+- Authenticate players in game to validate they are who host says they are? #121
+  - generate keys and challenge each other?
+- Protect player names from being used by others in multiplayer games ? #120
+  - create keys that lock down known player names?
+- Allow blocked ip/name list ? #119
+  - for host?
+  - kick / ban?
+- Lan game publishing ? #118
 - Keep developing smasher.c to find new issues. #242
 - Send forsaken p2p related events to the server for debugging syncing issues?
 - Nat
@@ -172,11 +200,15 @@ astyle --style=allman --indent=force-tab --indent-classes --indent-switches --in
 # Community
 
 - Track active irc users and hosted games to show stats on server?
+- Team based information in stats screen. #132
+- Save single/multi player stats to server? #133
 - Our own wikipedia page?
 
 
 # GamePlay Ideas
 
+- Ability to configure what weapons, shield, hull etc.. a player is spawned with? #134
+- Random level select mode. #137
 - Fix demo support?
 - Portal Gun?
 - Survival Mode? (like tekken survival mode)
