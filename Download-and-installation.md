@@ -25,9 +25,9 @@ If the builds below don't work out for you then you can also compile the game yo
 
 Download, unzip, and run the bundle:
 
-[32 bit bundle](https://www.dropbox.com/s/bl7dbkxphmvqohl/PX32.app.zip) Built/Tested on OSX 10.8.*
+[32 bit bundle](https://www.dropbox.com/s/5oyj433orpeq5au/PX32.app.zip) Built/Tested on OSX 10.8.*
 
-[64 bit bundle](https://www.dropbox.com/s/3itelk1wwmj4nas/PX64.app.zip) Built/Tested on OSX 10.8.*
+[64 bit bundle](https://www.dropbox.com/s/ioo3b0hz5jubzo8/PX64.app.zip) Built/Tested on OSX 10.8.*
 
 
 ### If all else fails
