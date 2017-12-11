@@ -11,7 +11,7 @@ If the builds below don't work out for you then you can also compile the game yo
 
 ## New Users (Linux and Windows)
 
-[Projectx.zip](https://www.dropbox.com/s/e5e4l16pzc2mvuk/projectx.zip) [143.7 MB]
+[Projectx.zip](https://www.dropbox.com/s/fawhmi5k14n9a89/projectx.zip) [143.7 MB]
 
 `MD5 checksum: 11d00ce3c44bf4103b64aaa4381f4487`
 
