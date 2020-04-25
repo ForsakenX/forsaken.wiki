@@ -1,7 +1,3 @@
-# IRC
-
-Join through the web portal: http://forsakenx.github.com/lobby/
-
-Or click [#forsaken @ irc.freenode.net](irc://irc.freenode.net/#forsaken) to join with your irc client.
+Discord: https://discord.gg/ygtcycw
 
 Some of our friends can also be found through the links on the [[Descent Info]] page.
