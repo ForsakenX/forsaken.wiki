@@ -85,26 +85,26 @@ Also see Related Projects on the [[Home]] page.
 
 ## Are there any other Forsaken related sites ?
 
-* http://fly.thruhere.net/fsplanet - Old site kept alive since it contains information and downloads for the original Forsaken
+* https://forsakenx.github.io/fsplanet/ - Old site kept alive since it contains information and downloads for the original Forsaken
 * https://en.wikipedia.org/wiki/Forsaken_(video_game) - Information on wikipedia about original Forsaken.
 * http://www.webincredibles.com/forsaken/ - A site built by one of the Forsaken players.
 * http://www.thc-clan.de - A clan that use to play Forsaken and may still have some info up.
 
 The links section on Forsaken Planet contains a list of old sites:
 
-http://fly.thruhere.net/fsplanet
+https://forsakenx.github.io/fsplanet/
 
 
 
 ## Where can I get information that pertains to the original (cd) Forsaken ?
 
-Forsaken Planet is a great resource: http://fly.thruhere.net/fsplanet
+Forsaken Planet is a great resource: https://forsakenx.github.io/fsplanet/
 
 
 ## Where can I get more general information about Forsaken ?
 
 * https://en.wikipedia.org/wiki/Forsaken_(video_game)  For general information on the game.
-* http://fly.thruhere.net/fsplanet game play, single player, weapons, tactics and more.
+* https://forsakenx.github.io/fsplanet/ game play, single player, weapons, tactics and more.
 
 
 ## Wasn't there a Forsaken book?
