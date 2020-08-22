@@ -11,11 +11,11 @@ If the builds below don't work out for you then you can also compile the game yo
 
 ## New Users (Linux and Windows)
 
-[Projectx.zip](https://www.dropbox.com/s/fawhmi5k14n9a89/projectx.zip) [143.7 MB]
+[Projectx.zip](https://www.dropbox.com/s/8br8w99352m6kv1/projectx.zip) [140 MB]
 
-`MD5 checksum: 11d00ce3c44bf4103b64aaa4381f4487`
+`MD5 checksum: 2b492dcef7f47f95b364df83d6118f3e`
 
-`SHA256 checksum: 10a0bdd06097862787792256c98d53d7f3f4c98d01fa80dba606b6e747bef77c`
+`SHA256 checksum: dd7d402be5c60e8a55569278f22650f3c8f3afa9aaff97a676b2c6891389c51e`
 
 
 
