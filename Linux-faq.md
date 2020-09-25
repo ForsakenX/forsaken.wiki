@@ -1,14 +1,15 @@
+Note: the `forsaken-libs` repo has generally detailed information on building all dependencies from source.
+
+
 ## Ubuntu 11.10 oneiric
 
-    sudo apt-get install libopenal-dev
+    `sudo apt-get install libopenal-dev`
 
 ## 64bit
 
 You obviously should use the 64bit build.
 
-If you chose to use the 32bit build you will need to install 32bit libs.
-
-Check out [forsaken-libs](https://github.com/ForsakenX/forsaken-libs) for a semi updated list of 32bit libs you'll need.
+If you choose to use the 32bit build you will need to install 32bit libs.
 
 ## Mouse Issues
 
