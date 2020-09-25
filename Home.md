@@ -28,8 +28,6 @@ We are also working to replace the original data pack with new textures, sounds 
 
 See the [[Development]] and [[Porting Info]] sections for detailed information on the Forsaken engine.
 
-This page contains a [dated list of images](http://picasaweb.google.com/mr.danielaquino/Forsaken6dof) taken during various development phases.
-
 See the [Milestones](https://github.com/ForsakenX/forsaken/issues/milestones) for current development efforts.
 
 You may also want to take note of the [[License-faq]] if you want to copy any of the work.
@@ -43,15 +41,7 @@ These are new prototype engines and tools being built by the developers.
 * [ProjectX Ruby](https://github.com/chino/pxr)
 * [ProjectX WebGL](https://github.com/chino/pxwgl-net) 
 
-Lion also built [6dof](http://fly.thruhere.net/~lion/6dof/main/doc/README.html):
-* [images](http://fly.thruhere.net/~lion/images/6dof/)
-* [download](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
-* videos: [1](http://fly.thruhere.net/~lion/videos) [2](https://www.youtube.com/watch?feature=player_embedded&v=BkTBOKXZAJc).
-* forum posts:
-[1](http://fly.thruhere.net/~lion/6dofdemo-2010-03-09.tar.gz)
-[2](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1952)
-[3](http://www.odf-online.org/forum/viewtopic.php?p=1952#p1956)
-[4](http://www.odf-online.org/forum/viewtopic.php?f=13&t=81).
+
 
 There is also a prototype using [Blender](http://blender.org) game engine:
 * [[Level Editor and Modeling Tools]]
