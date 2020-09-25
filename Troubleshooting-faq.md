@@ -32,7 +32,7 @@ There isn't much we can do about this short of making hard coded fixes for every
 
 ## My wide screen monitor/tv seems stretched out ?
 
-You may need to pass -aspect:x:y on the command line to stop stretching.
+You may need to pass `-aspect:x:y` on the command line to stop stretching.
 
 
 
