@@ -1,12 +1,18 @@
-This tiny walk through will get you boot strapped quickly but it's
-no substitute for the [[Compiling]], [[Development]] and don't forget
-the [[Contributing]] sections!
+Quickly bootstrap a local development setup.
+
+Also see:
+- [[Compiling]]
+- [[Development]]
+- [[Contributing]]
+
+
 
 # Pick a place to put it
 
 ```shell
 cd ~
 ```
+
 
 # Clone Forsaken
 
@@ -19,20 +25,30 @@ while still having ability to commit locally..
 git clone https://github.com/ForsakenX/forsaken.git
 ```
 
+
+
 # Use it as your game folder too
 
 ```shell
 cd forsaken
 git clone https://github.com/ForsakenX/forsaken-data.git data
 git clone https://github.com/ForsakenX/forsaken-libs.git libs
-mkdir -f savegame logs configs pilots
+mkdir -p savegame logs configs pilots
 ```
 
-# Compile all the required libraries
+
+
+# Compile all the required 3rd party libraries
+
+Pay attention to any errors.  These will mostly be missing
+system packages needed for building.  An example is you will
+need `mercurial` and `cmake` installed.
 
 ```shell
 ./libs/src/build.sh
 ```
+
+
 
 # Compile Forsaken
 
@@ -40,25 +56,28 @@ mkdir -f savegame logs configs pilots
 ./libs/make.sh
 ```
 
+
+
 # Run Forsaken
 
 ```shell
 ./libs/run.sh
 ```
 
+
+
 # Notes on Scripts
 
-I generally make a few wrappers for make/run.sh that have
-common shortcuts I might use which is really up to your
-personal workflow.
+I generally make a few wrappers around `make.sh` and `run.sh`
+that have common shortcuts for my workflow.
 
-Hell you don't even need to use them if you built the libs
-your self or installed via system packages, your call...
+
 
 # Using another game folder
 
-In this setup you don't need to worry about -chdir since
-your forsaken folder IS your game folder..
+If you ever want to point to another asset folder for testing
+then just pass `-chdir` as the last option pointing to your game
+folder.
 
-If you ever want to use another folder then just pass -chdir
-as the last option pointing to your game folder..
+You don't need to do that here since in this case we treat this
+folder as the game folder.
