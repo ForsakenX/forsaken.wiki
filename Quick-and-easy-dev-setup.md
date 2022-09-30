@@ -16,10 +16,8 @@ cd ~
 
 # Clone Forsaken
 
-An obvious note here is you most likely want to change this url
-to clone your own fork of Forsaken if you want to make changes
-and send us pull requests.  But you can always do that later
-while still having ability to commit locally..
+Replace this url with your own fork if desired.
+
 
 ```shell
 git clone https://github.com/ForsakenX/forsaken.git
@@ -40,9 +38,9 @@ mkdir -p savegame logs configs pilots
 
 # Compile all the required 3rd party libraries
 
-Pay attention to any errors.  These will mostly be missing
-system packages needed for building.  An example is you will
-need `mercurial` and `cmake` installed.
+Pay attention to any errors.
+
+Install missing tools ex: `mecurial` `cmake` etc.
 
 ```shell
 ./libs/src/build.sh
