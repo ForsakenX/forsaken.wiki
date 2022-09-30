@@ -121,3 +121,26 @@ This was removed a long time ago because it used a Microsoft specific cd api whi
 We also moved away from using the old CD in general since we've updated textures, folder layouts, and various other things.
 
 We may one day add ability to play music in game back through other means.
+
+
+
+## Bots
+
+You must compile using `make BOT=1`.
+
+Here is a few practical examples of launching bots.
+
+See the [[Command-line]] docs for further details.
+
+Hosting a game:
+```
+./projectx -port:2300 -quickHost -window -mode:800:600 -noSfx -pilot:host
+```
+
+Joining a game:
+```
+./projectx -port:2301 -quickJoin -tcp localhost -window -mode:800:600 -noSfx -pilot:player
+```
+
+
+
