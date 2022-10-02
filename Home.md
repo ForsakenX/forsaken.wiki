@@ -37,6 +37,8 @@ You may also want to take note of the [[License-faq]] if you want to copy any of
 
 The original code can be found at [commit 1](https://github.com/ForsakenX/forsaken/commit/9fa7de8).
 
+The textures were updated to png but the original bmp images can be found at [commit 1](https://github.com/ForsakenX/forsaken-data/commit/d97ad1b) of the data folder.
+
 
 ## Related Projects
 
