@@ -1,5 +1,3 @@
-# Information on Developing Forsaken
-
 ## Analysis Tools
 
 [![SonarCloud](https://sonarcloud.io/api/project_badges/measure?project=ForsakenX_forsaken&metric=alert_status)](https://sonarcloud.io/summary/overall?id=ForsakenX_forsaken)
