@@ -11,7 +11,7 @@ If the builds below don't work out for you then you can also compile the game yo
 
 ## New Users (Linux and Windows)
 
-[Projectx.zip](https://www.dropbox.com/s/8br8w99352m6kv1/projectx.zip) [140 MB]
+[Projectx.zip](https://github.com/ForsakenX/forsaken/releases/download/v.1.18.2547/projectx_v1.18.2547.zip) [140 MB]
 
 `MD5 checksum: 2b492dcef7f47f95b364df83d6118f3e`
 
