@@ -54,7 +54,11 @@ Install missing tools ex: `mecurial` `cmake` etc.
 ./libs/make.sh
 ```
 
+# Create configs and pilots folders
 
+```shell
+mkdir configs pilots
+```
 
 # Run Forsaken
 
